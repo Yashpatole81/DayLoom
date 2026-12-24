@@ -1,0 +1,85 @@
+<svg viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="812" fill="#FFFCF6"/>
+
+  <!-- Status Bar -->
+  <rect width="375" height="48" fill="#FFFCF6"/>
+  <text x="20" y="32" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">9:41</text>
+  <text x="320" y="32" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">🔋 87%</text>
+
+  <!-- Navigation Bar -->
+  <rect x="24" y="56" width="327" height="44" rx="22" fill="#F5F0E6"/>
+  <text x="187.5" y="82" font-family="DM Sans" font-size="17" font-weight="600" fill="#252525" text-anchor="middle">Empty States</text>
+
+  <!-- Empty State 1: No Tasks Today -->
+  <g transform="translate(24, 120)">
+    <rect width="327" height="180" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+    <g transform="translate(163.5, 50)">
+      <!-- Empty inbox illustration -->
+      <rect x="-40" y="-40" width="80" height="60" rx="8" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="1.5"/>
+      <path d="M -30 -20 Q -40 -30 -20 -40 Q 0 -30 -10 -20" fill="#E8C3C3" opacity="0.5"/>
+      <line x1="-25" y1="-15" x2="5" y2="5" stroke="#E0DBD1" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="-25" y1="5" x2="5" y2="-15" stroke="#E0DBD1" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="-15" y1="10" x2="15" y2="10" stroke="#E0DBD1" stroke-width="1"/>
+      <line x1="-15" y1="20" x2="15" y2="20" stroke="#E0DBD1" stroke-width="1"/>
+    </g>
+    <text x="163.5" y="115" font-family="DM Sans" font-size="18" font-weight="600" fill="#252525" text-anchor="middle">No tasks today</text>
+    <text x="163.5" y="138" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="middle">Enjoy the space — or add something new</text>
+    <g transform="translate(83.5, 150)">
+      <rect width="160" height="36" rx="10" fill="#F5F0E6"/>
+      <text x="80" y="22" font-family="DM Sans" font-size="14" font-weight="500" fill="#252525" text-anchor="middle">+ Add Task</text>
+    </g>
+  </g>
+
+  <!-- Empty State 2: No Habits -->
+  <g transform="translate(24, 320)">
+    <rect width="327" height="180" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+    <g transform="translate(163.5, 50)">
+      <!-- Empty habit tracker -->
+      <g transform="translate(-45, -30)">
+        <circle cx="15" cy="15" r="15" fill="#EBF4E8" stroke="#E0DBD1" stroke-width="1.5"/>
+        <text x="15" y="21" font-family="DM Sans" font-size="16" text-anchor="middle">🔁</text>
+        <circle cx="55" cy="15" r="15" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="55" y="21" font-family="DM Sans" font-size="16" text-anchor="middle">🔁</text>
+        <circle cx="95" cy="15" r="15" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="95" y="21" font-family="DM Sans" font-size="16" text-anchor="middle">🔁</text>
+      </g>
+    </g>
+    <text x="163.5" y="115" font-family="DM Sans" font-size="18" font-weight="600" fill="#252525" text-anchor="middle">No habits yet</text>
+    <text x="163.5" y="138" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="middle">Start a small routine that compounds daily</text>
+    <g transform="translate(83.5, 150)">
+      <rect width="160" height="36" rx="10" fill="#EBF4E8"/>
+      <text x="80" y="22" font-family="DM Sans" font-size="14" font-weight="500" fill="#252525" text-anchor="middle">+ New Habit</text>
+    </g>
+  </g>
+
+  <!-- Empty State 3: No Focus Sessions -->
+  <g transform="translate(24, 520)">
+    <rect width="327" height="180" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+    <g transform="translate(163.5, 50)">
+      <!-- Empty focus timer -->
+      <circle cx="0" cy="0" r="45" fill="#EBF0F8" stroke="#E0DBD1" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#E0DBD1" stroke-width="3" stroke-dasharray="8 8"/>
+      <text x="0" y="5" font-family="Roboto Mono" font-size="24" font-weight="600" fill="#89857E" text-anchor="middle">25:00</text>
+      <text x="0" y="55" font-family="Caveat" font-size="20" fill="#89857E" text-anchor="middle">Ready when you are</text>
+    </g>
+    <text x="163.5" y="115" font-family="DM Sans" font-size="18" font-weight="600" fill="#252525" text-anchor="middle">No focus sessions</text>
+    <text x="163.5" y="138" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="middle">Start a session to see your deep work history</text>
+    <g transform="translate(83.5, 150)">
+      <rect width="160" height="36" rx="10" fill="#EBF0F8"/>
+      <text x="80" y="22" font-family="DM Sans" font-size="14" font-weight="500" fill="#252525" text-anchor="middle">Start Focus</text>
+    </g>
+  </g>
+
+  <!-- Empty State 4: No Notes (scrollable area indicator) -->
+  <g transform="translate(24, 720)">
+    <rect width="327" height="80" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+    <g transform="translate(163.5, 35)">
+      <text x="0" y="-10" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525" text-anchor="middle">No notes yet</text>
+      <text x="0" y="12" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Capture thoughts, ideas & quick references</text>
+    </g>
+  </g>
+
+  <!-- Home Indicator -->
+  <rect x="157.5" y="800" width="60" height="5" rx="2.5" fill="#D0CBC1"/>
+</svg>

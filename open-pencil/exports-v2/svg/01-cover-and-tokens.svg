@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1633" height="900" viewBox="0 0 1633 900">
+  <defs>
+    <clipPath id="clip0">
+      <path d="M16.5 0L191.5 0A16.5 16.5 0 0 1 208 16.5L208 16.5A16.5 16.5 0 0 1 191.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z"/>
+    </clipPath>
+    <clipPath id="clip1">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip3">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip4">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip5">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip6">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip7">
+      <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+  </defs>
+  <g>
+    <rect width="1440" height="900" fill="#1D3FA6"/>
+    <g transform="translate(56, 56)">
+      <g>
+        <text x="0" y="32" font-family="DM Sans" font-size="32" font-weight="700" fill="#FFFFFF">dayloom. </text>
+      </g>
+      <g transform="translate(1120, 6)">
+        <rect width="208" height="33" rx="16.5" ry="16.5" fill="#D9F473"/>
+        <path d="M16.5 0L191.5 0A16.5 16.5 0 0 1 208 16.5L208 16.5A16.5 16.5 0 0 1 191.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip0)"/>
+        <g transform="translate(14, 8)">
+          <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">3-TAB NAV + QUICK ADD (+)</text>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56, 299)">
+      <g>
+        <g>
+          <text x="0" y="76" font-family="Caveat" font-size="76" font-weight="700" fill="#D9F473">Plan your day.</text>
+        </g>
+        <g transform="translate(0, 96)">
+          <text x="0" y="76" font-family="Caveat" font-size="76" font-weight="700" fill="#FFFFFF">Build habits with joy.</text>
+        </g>
+        <g transform="translate(0, 192)">
+          <text x="0" y="18" font-family="DM Sans" font-size="18" fill="#E2E9FC">Playful, character-driven redesign combining DayLoom&apos;s warm hand-drawn journal soul with vibrant cobalt, lime, pastel pink, and lavender surfaces.</text>
+        </g>
+      </g>
+      <g transform="translate(828, 5)">
+        <g transform="translate(60, 0)">
+          <path d="M56.7 71.4C56.7 31.5 153.3 31.5 153.3 71.4" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M39.9 67.2L58.8 67.2L58.8 100.8L39.9 100.8L39.9 67.2Z" fill="#163185" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M151.2 67.2L170.1 67.2L170.1 100.8L151.2 100.8L151.2 67.2Z" fill="#163185" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M50.4 96.6C37.8 111.3 31.5 123.9 27.3 134.4" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18.9 130.2C18.9 126 23.1 123.9 27.3 126C31.5 128.1 31.5 136.5 25.2 138.6C21 138.6 18.9 134.4 18.9 130.2Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M159.6 96.6C172.2 111.3 178.5 123.9 182.7 134.4" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M178.5 130.2C178.5 126 182.7 123.9 186.9 126C191.1 128.1 191.1 136.5 184.8 138.6C180.6 138.6 178.5 134.4 178.5 130.2Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M77.7 153.3L73.5 191.1M132.3 153.3L136.5 191.1" fill="none" stroke="#171714" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M56.7 193.2L77.7 193.2M132.3 193.2L153.3 193.2" fill="none" stroke="#171714" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M52.5 58.8C52.5 50.4 58.8 46.2 67.2 46.2L142.8 46.2C151.2 46.2 157.5 50.4 157.5 58.8L157.5 142.8C157.5 151.2 151.2 155.4 142.8 155.4L67.2 155.4C58.8 155.4 52.5 151.2 52.5 142.8L52.5 58.8Z" fill="#D9F473" stroke="#171714" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M155.4 100.8C159.6 119.7 134.4 128.1 113.4 117.6" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M82.95 96.6C82.95 93.45 89.25 93.45 89.25 99.75C89.25 102.9 82.95 102.9 82.95 96.6Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M120.75 96.6C120.75 93.45 127.05 93.45 127.05 99.75C127.05 102.9 120.75 102.9 120.75 96.6Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M94.5 113.4C101.5 121.1 108.5 121.1 115.5 113.4" fill="none" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(290, 60)">
+          <path d="M23.33 35C29.17 35 32.5 41.67 27.5 46.67C20.83 50 16.67 41.67 23.33 35Z" fill="#D9F473" stroke="#D9F473" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M121.67 51.67C130 51.67 134.17 60 127.5 65.83C120 69.17 115.83 58.33 121.67 51.67Z" fill="#FDE1F5" stroke="#FDE1F5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 75C25.83 75 29.17 80.83 24.17 85.83C18.33 88.33 14.17 80.83 20 75Z" fill="#1D3FA6" stroke="#1D3FA6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M51.67 70L31.67 93.33M76.67 65L105 70" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M60 95L43.33 125L35 123.33M70 85L96.67 121.67L106.67 120" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M86.67 23.33C48.33 31.67 35 70 56.67 101.67L95 31.67L86.67 23.33Z" fill="#E64BB8" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M60 53.33C60 50.83 65 50.83 65 55.83C65 58.33 60 58.33 60 53.33Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M70 50C70 47.5 75 47.5 75 52.5C75 55 70 55 70 50Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M63.33 61.67C67.22 65 70.56 64.45 73.33 60" fill="none" stroke="#171714" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M18.33 128.33L131.67 128.33" fill="none" stroke="#171714" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(56, 717)">
+      <g>
+        <text x="0" y="12" font-family="Roboto Mono" font-size="12" font-weight="700" fill="#D9F473">COLOR PALETTE — DAYLOOM V2 TOKENS</text>
+      </g>
+      <g transform="translate(0, 31)">
+        <g>
+          <rect width="178" height="96" rx="18" ry="18" fill="#1D3FA6"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip1)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#FFFFFF">Cobalt Hero</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#FFFFFF">#1D3FA6</text>
+          </g>
+        </g>
+        <g transform="translate(192, 0)">
+          <rect width="178" height="96" rx="18" ry="18" fill="#D9F473"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip2)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Lime Accent</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#171714">#D9F473</text>
+          </g>
+        </g>
+        <g transform="translate(384, 0)">
+          <rect width="178" height="96" rx="18" ry="18" fill="#F7A4E0"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip3)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Pastel Pink</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#171714">#F7A4E0</text>
+          </g>
+        </g>
+        <g transform="translate(576, 0)">
+          <rect width="178" height="96" rx="18" ry="18" fill="#9AB0F9"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip4)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Lavender</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#171714">#9AB0F9</text>
+          </g>
+        </g>
+        <g transform="translate(768, 0)">
+          <rect width="178" height="96" rx="18" ry="18" fill="#F4B678"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip5)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Warm Peach</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#171714">#F4B678</text>
+          </g>
+        </g>
+        <g transform="translate(960, 0)">
+          <rect width="178" height="96" rx="18" ry="18" fill="#F7F6F0"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip6)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Off-White Paper</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#171714">#F7F6F0</text>
+          </g>
+        </g>
+        <g transform="translate(1152, 0)">
+          <rect width="178" height="96" rx="18" ry="18" fill="#171714"/>
+          <path d="M18 0L160 0A18 18 0 0 1 178 18L178 78A18 18 0 0 1 160 96L18 96A18 18 0 0 1 0 78L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip7)"/>
+          <g transform="translate(12, 52)">
+            <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#FFFFFF">Ink Border</text>
+          </g>
+          <g transform="translate(12, 69)">
+            <text x="0" y="10.5" font-family="Roboto Mono" font-size="10.5" fill="#FFFFFF">#171714</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

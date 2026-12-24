@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="1118" viewBox="0 0 1640 1118">
+  <defs>
+    <clipPath id="clip0">
+      <path d="M26 0L394 0A26 26 0 0 1 420 26L420 501A26 26 0 0 1 394 527L26 527A26 26 0 0 1 0 501L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <filter id="fx1" x="0" y="0" width="362" height="54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="2" result="fx1_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.17" result="fx1_color3"/>
+      <feComposite in="fx1_color3" in2="fx1_offset1" operator="in" result="fx1_dropShadow2"/>
+      <feBlend mode="normal" in="fx1_dropShadow2" in2="BackgroundImageFix" result="fx1_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx1_dropShadowBlend4" result="fx1_shape5"/>
+    </filter>
+    <clipPath id="clip2">
+      <path d="M18 0L342 0A18 18 0 0 1 360 18L360 34A18 18 0 0 1 342 52L18 52A18 18 0 0 1 0 34L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <filter id="fx3" x="0" y="0" width="362" height="54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="2" result="fx3_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.17" result="fx3_color3"/>
+      <feComposite in="fx3_color3" in2="fx3_offset1" operator="in" result="fx3_dropShadow2"/>
+      <feBlend mode="normal" in="fx3_dropShadow2" in2="BackgroundImageFix" result="fx3_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx3_dropShadowBlend4" result="fx3_shape5"/>
+    </filter>
+    <clipPath id="clip4">
+      <path d="M18 0L342 0A18 18 0 0 1 360 18L360 34A18 18 0 0 1 342 52L18 52A18 18 0 0 1 0 34L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <filter id="fx5" x="0" y="0" width="362" height="54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="2" result="fx5_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.17" result="fx5_color3"/>
+      <feComposite in="fx5_color3" in2="fx5_offset1" operator="in" result="fx5_dropShadow2"/>
+      <feBlend mode="normal" in="fx5_dropShadow2" in2="BackgroundImageFix" result="fx5_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx5_dropShadowBlend4" result="fx5_shape5"/>
+    </filter>
+    <clipPath id="clip6">
+      <path d="M18 0L342 0A18 18 0 0 1 360 18L360 34A18 18 0 0 1 342 52L18 52A18 18 0 0 1 0 34L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip7">
+      <path d="M16.5 0L33.5 0A16.5 16.5 0 0 1 50 16.5L50 16.5A16.5 16.5 0 0 1 33.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z"/>
+    </clipPath>
+    <clipPath id="clip8">
+      <path d="M16.5 0L47.5 0A16.5 16.5 0 0 1 64 16.5L64 16.5A16.5 16.5 0 0 1 47.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z"/>
+    </clipPath>
+    <clipPath id="clip9">
+      <path d="M16.5 0L62.5 0A16.5 16.5 0 0 1 79 16.5L79 16.5A16.5 16.5 0 0 1 62.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z"/>
+    </clipPath>
+    <clipPath id="clip10">
+      <path d="M16.5 0L40.5 0A16.5 16.5 0 0 1 57 16.5L57 16.5A16.5 16.5 0 0 1 40.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z"/>
+    </clipPath>
+    <clipPath id="clip11">
+      <path d="M26 0L424 0A26 26 0 0 1 450 26L450 434A26 26 0 0 1 424 460L26 460A26 26 0 0 1 0 434L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <filter id="fx12" x="-18" y="-12" width="340" height="94" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="0" dy="6" result="fx12_offset1"/>
+      <feGaussianBlur in="fx12_offset1" stdDeviation="9" result="fx12_blur2"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.12" result="fx12_color4"/>
+      <feComposite in="fx12_color4" in2="fx12_blur2" operator="in" result="fx12_dropShadow3"/>
+      <feBlend mode="normal" in="fx12_dropShadow3" in2="BackgroundImageFix" result="fx12_dropShadowBlend5"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx12_dropShadowBlend5" result="fx12_shape6"/>
+    </filter>
+    <clipPath id="clip13">
+      <path d="M29 0L257 0A29 29 0 0 1 286 29L286 29A29 29 0 0 1 257 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z"/>
+    </clipPath>
+    <filter id="fx14" x="0" y="0" width="60" height="62" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="4" result="fx14_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.22" result="fx14_color3"/>
+      <feComposite in="fx14_color3" in2="fx14_offset1" operator="in" result="fx14_dropShadow2"/>
+      <feBlend mode="normal" in="fx14_dropShadow2" in2="BackgroundImageFix" result="fx14_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx14_dropShadowBlend4" result="fx14_shape5"/>
+    </filter>
+    <clipPath id="clip15">
+      <path d="M29 0L29 0A29 29 0 0 1 58 29L58 29A29 29 0 0 1 29 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z"/>
+    </clipPath>
+    <filter id="fx16" x="-18" y="-12" width="340" height="94" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="0" dy="6" result="fx16_offset1"/>
+      <feGaussianBlur in="fx16_offset1" stdDeviation="9" result="fx16_blur2"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.12" result="fx16_color4"/>
+      <feComposite in="fx16_color4" in2="fx16_blur2" operator="in" result="fx16_dropShadow3"/>
+      <feBlend mode="normal" in="fx16_dropShadow3" in2="BackgroundImageFix" result="fx16_dropShadowBlend5"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx16_dropShadowBlend5" result="fx16_shape6"/>
+    </filter>
+    <clipPath id="clip17">
+      <path d="M29 0L257 0A29 29 0 0 1 286 29L286 29A29 29 0 0 1 257 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z"/>
+    </clipPath>
+    <filter id="fx18" x="0" y="0" width="60" height="62" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="4" result="fx18_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.22" result="fx18_color3"/>
+      <feComposite in="fx18_color3" in2="fx18_offset1" operator="in" result="fx18_dropShadow2"/>
+      <feBlend mode="normal" in="fx18_dropShadow2" in2="BackgroundImageFix" result="fx18_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx18_dropShadowBlend4" result="fx18_shape5"/>
+    </filter>
+    <clipPath id="clip19">
+      <path d="M29 0L29 0A29 29 0 0 1 58 29L58 29A29 29 0 0 1 29 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z"/>
+    </clipPath>
+    <filter id="fx20" x="-18" y="-12" width="340" height="94" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="0" dy="6" result="fx20_offset1"/>
+      <feGaussianBlur in="fx20_offset1" stdDeviation="9" result="fx20_blur2"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.12" result="fx20_color4"/>
+      <feComposite in="fx20_color4" in2="fx20_blur2" operator="in" result="fx20_dropShadow3"/>
+      <feBlend mode="normal" in="fx20_dropShadow3" in2="BackgroundImageFix" result="fx20_dropShadowBlend5"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx20_dropShadowBlend5" result="fx20_shape6"/>
+    </filter>
+    <clipPath id="clip21">
+      <path d="M29 0L257 0A29 29 0 0 1 286 29L286 29A29 29 0 0 1 257 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z"/>
+    </clipPath>
+    <filter id="fx22" x="0" y="0" width="60" height="62" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="4" result="fx22_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.22" result="fx22_color3"/>
+      <feComposite in="fx22_color3" in2="fx22_offset1" operator="in" result="fx22_dropShadow2"/>
+      <feBlend mode="normal" in="fx22_dropShadow2" in2="BackgroundImageFix" result="fx22_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx22_dropShadowBlend4" result="fx22_shape5"/>
+    </filter>
+    <clipPath id="clip23">
+      <path d="M29 0L29 0A29 29 0 0 1 58 29L58 29A29 29 0 0 1 29 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z"/>
+    </clipPath>
+    <clipPath id="clip24">
+      <path d="M26 0L586 0A26 26 0 0 1 612 26L612 159A26 26 0 0 1 586 185L26 185A26 26 0 0 1 0 159L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <clipPath id="clip25">
+      <path d="M18 0L110 0A18 18 0 0 1 128 18L128 108A18 18 0 0 1 110 126L18 126A18 18 0 0 1 0 108L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip26">
+      <path d="M18 0L110 0A18 18 0 0 1 128 18L128 84A18 18 0 0 1 110 102L18 102A18 18 0 0 1 0 84L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip27">
+      <path d="M18 0L110 0A18 18 0 0 1 128 18L128 104A18 18 0 0 1 110 122L18 122A18 18 0 0 1 0 104L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip28">
+      <path d="M18 0L110 0A18 18 0 0 1 128 18L128 88A18 18 0 0 1 110 106L18 106A18 18 0 0 1 0 88L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip29">
+      <path d="M26 0L870 0A26 26 0 0 1 896 26L896 273A26 26 0 0 1 870 299L26 299A26 26 0 0 1 0 273L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <filter id="fx30" x="0" y="0" width="414" height="117" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="3" result="fx30_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.1" result="fx30_color3"/>
+      <feComposite in="fx30_color3" in2="fx30_offset1" operator="in" result="fx30_dropShadow2"/>
+      <feBlend mode="normal" in="fx30_dropShadow2" in2="BackgroundImageFix" result="fx30_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx30_dropShadowBlend4" result="fx30_shape5"/>
+    </filter>
+    <clipPath id="clip31">
+      <path d="M24 0L388 0A24 24 0 0 1 412 24L412 90A24 24 0 0 1 388 114L24 114A24 24 0 0 1 0 90L0 24A24 24 0 0 1 24 0Z"/>
+    </clipPath>
+    <clipPath id="clip32">
+      <path d="M12 0L61 0A12 12 0 0 1 73 12L73 12A12 12 0 0 1 61 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z"/>
+    </clipPath>
+    <filter id="fx33" x="0" y="0" width="414" height="117" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="3" result="fx33_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.1" result="fx33_color3"/>
+      <feComposite in="fx33_color3" in2="fx33_offset1" operator="in" result="fx33_dropShadow2"/>
+      <feBlend mode="normal" in="fx33_dropShadow2" in2="BackgroundImageFix" result="fx33_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx33_dropShadowBlend4" result="fx33_shape5"/>
+    </filter>
+    <clipPath id="clip34">
+      <path d="M24 0L388 0A24 24 0 0 1 412 24L412 90A24 24 0 0 1 388 114L24 114A24 24 0 0 1 0 90L0 24A24 24 0 0 1 24 0Z"/>
+    </clipPath>
+    <clipPath id="clip35">
+      <path d="M12 0L48 0A12 12 0 0 1 60 12L60 12A12 12 0 0 1 48 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z"/>
+    </clipPath>
+    <filter id="fx36" x="0" y="0" width="414" height="65" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="3" result="fx36_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.1" result="fx36_color3"/>
+      <feComposite in="fx36_color3" in2="fx36_offset1" operator="in" result="fx36_dropShadow2"/>
+      <feBlend mode="normal" in="fx36_dropShadow2" in2="BackgroundImageFix" result="fx36_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx36_dropShadowBlend4" result="fx36_shape5"/>
+    </filter>
+    <clipPath id="clip37">
+      <path d="M18 0L394 0A18 18 0 0 1 412 18L412 44A18 18 0 0 1 394 62L18 62A18 18 0 0 1 0 44L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip38">
+      <path d="M12 0L12 0A12 12 0 0 1 24 12L24 12A12 12 0 0 1 12 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z"/>
+    </clipPath>
+    <clipPath id="clip39">
+      <path d="M11 0L31 0A11 11 0 0 1 42 11L42 11A11 11 0 0 1 31 22L11 22A11 11 0 0 1 0 11L0 11A11 11 0 0 1 11 0Z"/>
+    </clipPath>
+    <filter id="fx40" x="0" y="0" width="414" height="65" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset in="hardAlpha" dx="2" dy="3" result="fx40_offset1"/>
+      <feFlood flood-color="#1E1E19" flood-opacity="0.1" result="fx40_color3"/>
+      <feComposite in="fx40_color3" in2="fx40_offset1" operator="in" result="fx40_dropShadow2"/>
+      <feBlend mode="normal" in="fx40_dropShadow2" in2="BackgroundImageFix" result="fx40_dropShadowBlend4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="fx40_dropShadowBlend4" result="fx40_shape5"/>
+    </filter>
+    <clipPath id="clip41">
+      <path d="M18 0L394 0A18 18 0 0 1 412 18L412 44A18 18 0 0 1 394 62L18 62A18 18 0 0 1 0 44L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+    <clipPath id="clip42">
+      <path d="M12 0L12 0A12 12 0 0 1 24 12L24 12A12 12 0 0 1 12 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z"/>
+    </clipPath>
+    <clipPath id="clip43">
+      <path d="M11 0L55 0A11 11 0 0 1 66 11L66 11A11 11 0 0 1 55 22L11 22A11 11 0 0 1 0 11L0 11A11 11 0 0 1 11 0Z"/>
+    </clipPath>
+    <clipPath id="clip44">
+      <path d="M26 0L590 0A26 26 0 0 1 616 26L616 277A26 26 0 0 1 590 303L26 303A26 26 0 0 1 0 277L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <clipPath id="clip45">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip46">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip47">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip48">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip49">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip50">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip51">
+      <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+    <clipPath id="clip52">
+      <path d="M18 0L542 0A18 18 0 0 1 560 18L560 56A18 18 0 0 1 542 74L18 74A18 18 0 0 1 0 56L0 18A18 18 0 0 1 18 0Z"/>
+    </clipPath>
+  </defs>
+  <g>
+    <rect width="1640" height="1118" fill="#F7F6F0"/>
+    <g transform="translate(48, 48)">
+      <g>
+        <text x="0" y="13" font-family="Roboto Mono" font-size="13" font-weight="700" fill="#1D3FA6">DAYLOOM V2 — DESIGN SYSTEM &amp; REUSABLE COMPONENTS</text>
+      </g>
+      <g transform="translate(0, 27)">
+        <text x="0" y="44" font-family="Caveat" font-size="44" font-weight="700" fill="#171714">Playful, character-driven &amp; hand-drawn</text>
+      </g>
+      <g transform="translate(0, 97)">
+        <text x="0" y="16" font-family="DM Sans" font-size="16" fill="#5F5E55">3-tab bottom navigation (Today · Plan · Progress) + separate floating Quick Add (+). All components use real editable OpenPencil Component nodes.</text>
+      </g>
+    </g>
+    <g transform="translate(48, 204)">
+      <g>
+        <rect width="420" height="527" rx="26" ry="26" fill="#FFFFFF"/>
+        <path d="M26 0L394 0A26 26 0 0 1 420 26L420 501A26 26 0 0 1 394 527L26 527A26 26 0 0 1 0 501L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip0)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Buttons &amp; Actions</text>
+        </g>
+        <g transform="translate(24, 61)">
+          <g filter="url(#fx1)">
+            <rect width="360" height="52" rx="18" ry="18" fill="#171714"/>
+            <path d="M18 0L342 0A18 18 0 0 1 360 18L360 34A18 18 0 0 1 342 52L18 52A18 18 0 0 1 0 34L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4.4" clip-path="url(#clip2)"/>
+            <g transform="translate(117, 15.5)">
+              <text x="0" y="15" font-family="DM Sans" font-size="15" font-weight="700" fill="#FFFFFF">Finish session</text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 175)">
+          <g filter="url(#fx3)">
+            <rect width="360" height="52" rx="18" ry="18" fill="#D9F473"/>
+            <path d="M18 0L342 0A18 18 0 0 1 360 18L360 34A18 18 0 0 1 342 52L18 52A18 18 0 0 1 0 34L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4.4" clip-path="url(#clip4)"/>
+            <g transform="translate(130.5, 15.5)">
+              <text x="0" y="15" font-family="DM Sans" font-size="15" font-weight="700" fill="#171714">Get started</text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 289)">
+          <g filter="url(#fx5)">
+            <rect width="360" height="52" rx="18" ry="18" fill="#F7A4E0"/>
+            <path d="M18 0L342 0A18 18 0 0 1 360 18L360 34A18 18 0 0 1 342 52L18 52A18 18 0 0 1 0 34L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="4.4" clip-path="url(#clip6)"/>
+            <g transform="translate(139.5, 15.5)">
+              <text x="0" y="15" font-family="DM Sans" font-size="15" font-weight="700" fill="#171714">Add Habit</text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 403)">
+          <g>
+            <rect width="50" height="33" rx="16.5" ry="16.5" fill="#171714"/>
+            <path d="M16.5 0L33.5 0A16.5 16.5 0 0 1 50 16.5L50 16.5A16.5 16.5 0 0 1 33.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z" fill="none" stroke="#171714" stroke-width="3.2" clip-path="url(#clip7)"/>
+            <g transform="translate(14, 8)">
+              <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#D9F473">All</text>
+            </g>
+          </g>
+          <g transform="translate(108, 0)">
+            <g>
+              <rect width="64" height="33" rx="16.5" ry="16.5" fill="#ECFBC0"/>
+              <path d="M16.5 0L47.5 0A16.5 16.5 0 0 1 64 16.5L64 16.5A16.5 16.5 0 0 1 47.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z" fill="none" stroke="#171714" stroke-width="3.2" clip-path="url(#clip8)"/>
+              <g transform="translate(14, 8)">
+                <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Today</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(216, 0)">
+            <g>
+              <rect width="79" height="33" rx="16.5" ry="16.5" fill="#FDE1F5"/>
+              <path d="M16.5 0L62.5 0A16.5 16.5 0 0 1 79 16.5L79 16.5A16.5 16.5 0 0 1 62.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z" fill="none" stroke="#171714" stroke-width="3.2" clip-path="url(#clip9)"/>
+              <g transform="translate(14, 8)">
+                <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Pending</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(324, 0)">
+            <g>
+              <rect width="57" height="33" rx="16.5" ry="16.5" fill="#E1E7FD"/>
+              <path d="M16.5 0L40.5 0A16.5 16.5 0 0 1 57 16.5L57 16.5A16.5 16.5 0 0 1 40.5 33L16.5 33A16.5 16.5 0 0 1 0 16.5L0 16.5A16.5 16.5 0 0 1 16.5 0Z" fill="none" stroke="#171714" stroke-width="3.2" clip-path="url(#clip10)"/>
+              <g transform="translate(14, 8)">
+                <text x="0" y="12" font-family="DM Sans" font-size="12" font-weight="700" fill="#171714">Done</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(448, 0)">
+        <rect width="450" height="460" rx="26" ry="26" fill="#FFFFFF"/>
+        <path d="M26 0L424 0A26 26 0 0 1 450 26L450 434A26 26 0 0 1 424 460L26 460A26 26 0 0 1 0 434L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip11)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">3-Tab Floating Navigation + Quick Add (+)</text>
+        </g>
+        <g transform="translate(24, 65)">
+          <g>
+            <g transform="translate(0, 1)" filter="url(#fx12)">
+              <rect width="286" height="58" rx="29" ry="29" fill="#FFFFFF"/>
+              <path d="M29 0L257 0A29 29 0 0 1 286 29L286 29A29 29 0 0 1 257 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z" fill="none" stroke="#171714" stroke-width="4.4" clip-path="url(#clip13)"/>
+              <g transform="translate(8, 8)">
+                <rect width="94" height="42" rx="21" ry="21" fill="#171714"/>
+                <g transform="translate(16, 12)">
+                  <path d="M9 2.25C5.25 2.25 2.25 5.25 2.25 9C2.25 12.75 5.25 15.75 9 15.75C12.75 15.75 15.75 12.75 15.75 9" fill="none" stroke="#D9F473" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 5.25L9 9L11.63 10.5" fill="none" stroke="#D9F473" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Today</text>
+                </g>
+              </g>
+              <g transform="translate(102, 8)">
+                <rect width="86" height="42" rx="21" ry="21" fill="#000000" fill-opacity="0"/>
+                <g transform="translate(16, 12)">
+                  <path d="M3 4.5C3 3.6 3.75 3 4.5 3L13.5 3C14.25 3 15 3.6 15 4.5L15 14.25C15 15 14.25 15.75 13.5 15.75L4.5 15.75C3.75 15.75 3 15 3 14.25L3 4.5Z" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M6 1.5L6 3.75M12 1.5L12 3.75M3 7.13L15 7.13M6 10.5L9 10.5M6 13.13L11.63 13.13" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="500" fill="#5F5E55">Plan</text>
+                </g>
+              </g>
+              <g transform="translate(188, 8)">
+                <rect width="116" height="42" rx="21" ry="21" fill="#000000" fill-opacity="0"/>
+                <g transform="translate(16, 12)">
+                  <path d="M2.25 15L15.75 15" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M4.5 15L4.5 9.75M9 15L9 3.75M13.5 15L13.5 7.5" fill="none" stroke="#5F5E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="500" fill="#5F5E55">Progress</text>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(299, 1)" filter="url(#fx14)">
+              <rect width="58" height="58" rx="29" ry="29" fill="#D9F473"/>
+              <path d="M29 0L29 0A29 29 0 0 1 58 29L58 29A29 29 0 0 1 29 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z" fill="none" stroke="#171714" stroke-width="4.8" clip-path="url(#clip15)"/>
+              <g transform="translate(17, 17)">
+                <path d="M12 5L12 19M5 12L19 12" fill="none" stroke="#171714" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 183)">
+          <g>
+            <g transform="translate(0, 1)" filter="url(#fx16)">
+              <rect width="286" height="58" rx="29" ry="29" fill="#FFFFFF"/>
+              <path d="M29 0L257 0A29 29 0 0 1 286 29L286 29A29 29 0 0 1 257 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z" fill="none" stroke="#171714" stroke-width="4.4" clip-path="url(#clip17)"/>
+              <g transform="translate(8, 8)">
+                <rect width="94" height="42" rx="21" ry="21" fill="#000000" fill-opacity="0"/>
+                <g transform="translate(16, 12)">
+                  <path d="M9 2.25C5.25 2.25 2.25 5.25 2.25 9C2.25 12.75 5.25 15.75 9 15.75C12.75 15.75 15.75 12.75 15.75 9" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 5.25L9 9L11.63 10.5" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="500" fill="#5F5E55">Today</text>
+                </g>
+              </g>
+              <g transform="translate(102, 8)">
+                <rect width="86" height="42" rx="21" ry="21" fill="#171714"/>
+                <g transform="translate(16, 12)">
+                  <path d="M3 4.5C3 3.6 3.75 3 4.5 3L13.5 3C14.25 3 15 3.6 15 4.5L15 14.25C15 15 14.25 15.75 13.5 15.75L4.5 15.75C3.75 15.75 3 15 3 14.25L3 4.5Z" fill="none" stroke="#D9F473" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M6 1.5L6 3.75M12 1.5L12 3.75M3 7.13L15 7.13M6 10.5L9 10.5M6 13.13L11.63 13.13" fill="none" stroke="#D9F473" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Plan</text>
+                </g>
+              </g>
+              <g transform="translate(188, 8)">
+                <rect width="116" height="42" rx="21" ry="21" fill="#000000" fill-opacity="0"/>
+                <g transform="translate(16, 12)">
+                  <path d="M2.25 15L15.75 15" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M4.5 15L4.5 9.75M9 15L9 3.75M13.5 15L13.5 7.5" fill="none" stroke="#5F5E55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="500" fill="#5F5E55">Progress</text>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(299, 1)" filter="url(#fx18)">
+              <rect width="58" height="58" rx="29" ry="29" fill="#D9F473"/>
+              <path d="M29 0L29 0A29 29 0 0 1 58 29L58 29A29 29 0 0 1 29 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z" fill="none" stroke="#171714" stroke-width="4.8" clip-path="url(#clip19)"/>
+              <g transform="translate(17, 17)">
+                <path d="M12 5L12 19M5 12L19 12" fill="none" stroke="#171714" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 301)">
+          <g>
+            <g transform="translate(0, 1)" filter="url(#fx20)">
+              <rect width="286" height="58" rx="29" ry="29" fill="#FFFFFF"/>
+              <path d="M29 0L257 0A29 29 0 0 1 286 29L286 29A29 29 0 0 1 257 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z" fill="none" stroke="#171714" stroke-width="4.4" clip-path="url(#clip21)"/>
+              <g transform="translate(8, 8)">
+                <rect width="94" height="42" rx="21" ry="21" fill="#000000" fill-opacity="0"/>
+                <g transform="translate(16, 12)">
+                  <path d="M9 2.25C5.25 2.25 2.25 5.25 2.25 9C2.25 12.75 5.25 15.75 9 15.75C12.75 15.75 15.75 12.75 15.75 9" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 5.25L9 9L11.63 10.5" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="500" fill="#5F5E55">Today</text>
+                </g>
+              </g>
+              <g transform="translate(102, 8)">
+                <rect width="86" height="42" rx="21" ry="21" fill="#000000" fill-opacity="0"/>
+                <g transform="translate(16, 12)">
+                  <path d="M3 4.5C3 3.6 3.75 3 4.5 3L13.5 3C14.25 3 15 3.6 15 4.5L15 14.25C15 15 14.25 15.75 13.5 15.75L4.5 15.75C3.75 15.75 3 15 3 14.25L3 4.5Z" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M6 1.5L6 3.75M12 1.5L12 3.75M3 7.13L15 7.13M6 10.5L9 10.5M6 13.13L11.63 13.13" fill="none" stroke="#5F5E55" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="500" fill="#5F5E55">Plan</text>
+                </g>
+              </g>
+              <g transform="translate(188, 8)">
+                <rect width="116" height="42" rx="21" ry="21" fill="#171714"/>
+                <g transform="translate(16, 12)">
+                  <path d="M2.25 15L15.75 15" fill="none" stroke="#D9F473" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M4.5 15L4.5 9.75M9 15L9 3.75M13.5 15L13.5 7.5" fill="none" stroke="#D9F473" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(40, 12)">
+                  <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Progress</text>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(299, 1)" filter="url(#fx22)">
+              <rect width="58" height="58" rx="29" ry="29" fill="#D9F473"/>
+              <path d="M29 0L29 0A29 29 0 0 1 58 29L58 29A29 29 0 0 1 29 58L29 58A29 29 0 0 1 0 29L0 29A29 29 0 0 1 29 0Z" fill="none" stroke="#171714" stroke-width="4.8" clip-path="url(#clip23)"/>
+              <g transform="translate(17, 17)">
+                <path d="M12 5L12 19M5 12L19 12" fill="none" stroke="#171714" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 419)">
+          <text x="0" y="12" font-family="DM Sans" font-size="12" fill="#5F5E55">Separate circular lime FAB opens Quick Add (Task · Habit · Event). No 4th or 5th destination.</text>
+        </g>
+      </g>
+      <g transform="translate(926, 0)">
+        <rect width="612" height="185" rx="26" ry="26" fill="#1D3FA6"/>
+        <path d="M26 0L586 0A26 26 0 0 1 612 26L612 159A26 26 0 0 1 586 185L26 185A26 26 0 0 1 0 159L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip24)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#D9F473">Hand-Drawn Animated Character Roster</text>
+        </g>
+        <g transform="translate(24, 61)">
+          <g>
+            <rect width="128" height="126" rx="18" ry="18" fill="#163185"/>
+            <path d="M18 0L110 0A18 18 0 0 1 128 18L128 108A18 18 0 0 1 110 126L18 126A18 18 0 0 1 0 108L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#D9F473" stroke-width="3.2" clip-path="url(#clip25)"/>
+            <g transform="translate(22, 10)">
+              <path d="M22.68 28.56C22.68 12.6 61.32 12.6 61.32 28.56" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15.96 26.88L23.52 26.88L23.52 40.32L15.96 40.32L15.96 26.88Z" fill="#163185" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M60.48 26.88L68.04 26.88L68.04 40.32L60.48 40.32L60.48 26.88Z" fill="#163185" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20.16 38.64C15.12 44.52 12.6 49.56 10.92 53.76" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M7.56 52.08C7.56 50.4 9.24 49.56 10.92 50.4C12.6 51.24 12.6 54.6 10.08 55.44C8.4 55.44 7.56 53.76 7.56 52.08Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M63.84 38.64C68.88 44.52 71.4 49.56 73.08 53.76" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M71.4 52.08C71.4 50.4 73.08 49.56 74.76 50.4C76.44 51.24 76.44 54.6 73.92 55.44C72.24 55.44 71.4 53.76 71.4 52.08Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M31.08 61.32L29.4 76.44M52.92 61.32L54.6 76.44" fill="none" stroke="#171714" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22.68 77.28L31.08 77.28M52.92 77.28L61.32 77.28" fill="none" stroke="#171714" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21 23.52C21 20.16 23.52 18.48 26.88 18.48L57.12 18.48C60.48 18.48 63 20.16 63 23.52L63 57.12C63 60.48 60.48 62.16 57.12 62.16L26.88 62.16C23.52 62.16 21 60.48 21 57.12L21 23.52Z" fill="#D9F473" stroke="#171714" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M62.16 40.32C63.84 47.88 53.76 51.24 45.36 47.04" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M33.18 38.64C33.18 37.38 35.7 37.38 35.7 39.9C35.7 41.16 33.18 41.16 33.18 38.64Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M48.3 38.64C48.3 37.38 50.82 37.38 50.82 39.9C50.82 41.16 48.3 41.16 48.3 38.64Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M37.8 45.36C40.6 48.44 43.4 48.44 46.2 45.36" fill="none" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g transform="translate(47.5, 100)">
+              <text x="0" y="11" font-family="DM Sans" font-size="11" font-weight="700" fill="#FFFFFF">Buddy</text>
+            </g>
+          </g>
+          <g transform="translate(112, 0)">
+            <g>
+              <rect width="128" height="102" rx="18" ry="18" fill="#D9F473"/>
+              <path d="M18 0L110 0A18 18 0 0 1 128 18L128 84A18 18 0 0 1 110 102L18 102A18 18 0 0 1 0 84L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="3.6" clip-path="url(#clip26)"/>
+              <g transform="translate(22, 10)">
+                <path d="M42 9.6C57.6 9.6 69.6 20.4 69.6 33.6C69.6 46.8 57.6 56.4 42 56.4C26.4 56.4 14.4 46.8 14.4 33.6C14.4 20.4 26.4 9.6 42 9.6Z" fill="#ECFBC0" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28.8 28.8C32 32 35.2 32 38.4 28.8" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M45.6 28.8C48.8 32 52 32 55.2 28.8" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M39 36C41 38 43 38 45 36" fill="none" stroke="#171714" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M6 8.4L13.2 8.4L6 16.8L13.2 16.8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15.6 18L20.4 18L15.6 24L20.4 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(44, 76)">
+                <text x="0" y="11" font-family="DM Sans" font-size="11" font-weight="700" fill="#171714">Sleepy</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(224, 0)">
+            <g>
+              <rect width="128" height="122" rx="18" ry="18" fill="#FDE1F5"/>
+              <path d="M18 0L110 0A18 18 0 0 1 128 18L128 104A18 18 0 0 1 110 122L18 122A18 18 0 0 1 0 104L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="3.6" clip-path="url(#clip27)"/>
+              <g transform="translate(22, 10)">
+                <path d="M13.07 19.6C16.33 19.6 18.2 23.33 15.4 26.13C11.67 28 9.33 23.33 13.07 19.6Z" fill="#D9F473" stroke="#D9F473" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M68.13 28.93C72.8 28.93 75.13 33.6 71.4 36.87C67.2 38.73 64.87 32.67 68.13 28.93Z" fill="#FDE1F5" stroke="#FDE1F5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M11.2 42C14.47 42 16.33 45.27 13.53 48.07C10.27 49.47 7.93 45.27 11.2 42Z" fill="#1D3FA6" stroke="#1D3FA6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28.93 39.2L17.73 52.27M42.93 36.4L58.8 39.2" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M33.6 53.2L24.27 70L19.6 69.07M39.2 47.6L54.13 68.13L59.73 67.2" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M48.53 13.07C27.07 17.73 19.6 39.2 31.73 56.93L53.2 17.73L48.53 13.07Z" fill="#E64BB8" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M33.6 29.87C33.6 28.47 36.4 28.47 36.4 31.27C36.4 32.67 33.6 32.67 33.6 29.87Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M39.2 28C39.2 26.6 42 26.6 42 29.4C42 30.8 39.2 30.8 39.2 28Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M35.47 34.53C37.64 36.4 39.51 36.09 41.07 33.6" fill="none" stroke="#171714" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10.27 71.87L73.73 71.87" fill="none" stroke="#171714" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(44, 96)">
+                <text x="0" y="11" font-family="DM Sans" font-size="11" font-weight="700" fill="#171714">Walker</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(336, 0)">
+            <g>
+              <rect width="128" height="106" rx="18" ry="18" fill="#9AB0F9"/>
+              <path d="M18 0L110 0A18 18 0 0 1 128 18L128 88A18 18 0 0 1 110 106L18 106A18 18 0 0 1 0 88L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="3.6" clip-path="url(#clip28)"/>
+              <g transform="translate(22, 10)">
+                <path d="M21.6 31.2L9.6 19.2M62.4 31.2L74.4 19.2" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28.8 8.4L55.2 8.4L68.4 32.4L55.2 55.2L28.8 55.2L15.6 32.4L28.8 8.4Z" fill="#D9F473" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M31.2 27.6C34 30.8 36.8 30.8 39.6 27.6M44.4 27.6C47.2 30.8 50 30.8 52.8 27.6" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M38.4 36C40.8 38 43.2 38 45.6 36" fill="none" stroke="#171714" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M27.6 55.2C37.2 52 46.8 52 56.4 55.2" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(54, 80)">
+                <text x="0" y="11" font-family="DM Sans" font-size="11" font-weight="700" fill="#171714">Zen</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(48, 767)">
+      <g>
+        <rect width="896" height="299" rx="26" ry="26" fill="#FFFFFF"/>
+        <path d="M26 0L870 0A26 26 0 0 1 896 26L896 273A26 26 0 0 1 870 299L26 299A26 26 0 0 1 0 273L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip29)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Pastel Habit Cards &amp; Task Rows</text>
+        </g>
+        <g transform="translate(24, 61)">
+          <g filter="url(#fx30)">
+            <rect width="412" height="114" rx="24" ry="24" fill="#D9F473"/>
+            <path d="M24 0L388 0A24 24 0 0 1 412 24L412 90A24 24 0 0 1 388 114L24 114A24 24 0 0 1 0 90L0 24A24 24 0 0 1 24 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip31)"/>
+            <g transform="translate(16, 16)">
+              <g transform="translate(0, 0.5)">
+                <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Sleep for 8 hours</text>
+              </g>
+              <g transform="translate(307, 0)">
+                <rect width="73" height="24" rx="12" ry="12" fill="#FFFFFF" fill-opacity="0.67"/>
+                <path d="M12 0L61 0A12 12 0 0 1 73 12L73 12A12 12 0 0 1 61 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip32)"/>
+                <g transform="translate(10, 4)">
+                  <text x="0" y="11" font-family="DM Sans" font-size="11" font-weight="700" fill="#171714">Everyday</text>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(16, 40)">
+              <g transform="translate(143, 8)">
+                <path d="M40.6 9.28C55.68 9.28 67.28 19.72 67.28 32.48C67.28 45.24 55.68 54.52 40.6 54.52C25.52 54.52 13.92 45.24 13.92 32.48C13.92 19.72 25.52 9.28 40.6 9.28Z" fill="#ECFBC0" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M27.84 27.84C30.93 30.93 34.03 30.93 37.12 27.84" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M44.08 27.84C47.17 30.93 50.27 30.93 53.36 27.84" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M37.7 34.8C39.63 36.73 41.57 36.73 43.5 34.8" fill="none" stroke="#171714" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5.8 8.12L12.76 8.12L5.8 16.24L12.76 16.24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15.08 17.4L19.72 17.4L15.08 23.2L19.72 23.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(116, 0)">
+            <g filter="url(#fx33)">
+              <rect width="412" height="114" rx="24" ry="24" fill="#F7A4E0"/>
+              <path d="M24 0L388 0A24 24 0 0 1 412 24L412 90A24 24 0 0 1 388 114L24 114A24 24 0 0 1 0 90L0 24A24 24 0 0 1 24 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip34)"/>
+              <g transform="translate(16, 16)">
+                <g transform="translate(0, 0.5)">
+                  <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Go for a walk</text>
+                </g>
+                <g transform="translate(320, 0)">
+                  <rect width="60" height="24" rx="12" ry="12" fill="#FFFFFF" fill-opacity="0.67"/>
+                  <path d="M12 0L48 0A12 12 0 0 1 60 12L60 12A12 12 0 0 1 48 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip35)"/>
+                  <g transform="translate(10, 4)">
+                    <text x="0" y="11" font-family="DM Sans" font-size="11" font-weight="700" fill="#171714">25 min</text>
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(16, 40)">
+                <g transform="translate(152, 4)">
+                  <path d="M10.33 15.5C12.92 15.5 14.39 18.45 12.18 20.67C9.23 22.14 7.38 18.45 10.33 15.5Z" fill="#D9F473" stroke="#D9F473" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M53.88 22.88C57.57 22.88 59.42 26.57 56.46 29.15C53.14 30.63 51.3 25.83 53.88 22.88Z" fill="#FDE1F5" stroke="#FDE1F5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8.86 33.21C11.44 33.21 12.92 35.8 10.7 38.01C8.12 39.12 6.27 35.8 8.86 33.21Z" fill="#1D3FA6" stroke="#1D3FA6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M22.88 31L14.02 41.33M33.95 28.79L46.5 31" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M26.57 42.07L19.19 55.36L15.5 54.62M31 37.64L42.81 53.88L47.24 53.14" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M38.38 10.33C21.4 14.02 15.5 31 25.1 45.02L42.07 14.02L38.38 10.33Z" fill="#E64BB8" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M26.57 23.62C26.57 22.51 28.79 22.51 28.79 24.73C28.79 25.83 26.57 25.83 26.57 23.62Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M31 22.14C31 21.04 33.21 21.04 33.21 23.25C33.21 24.36 31 24.36 31 22.14Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M28.05 27.31C29.77 28.78 31.25 28.54 32.48 26.57" fill="none" stroke="#171714" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8.12 56.83L58.31 56.83" fill="none" stroke="#171714" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 175)">
+          <g filter="url(#fx36)">
+            <rect width="412" height="62" rx="18" ry="18" fill="#FFFFFF"/>
+            <path d="M18 0L394 0A18 18 0 0 1 412 18L412 44A18 18 0 0 1 394 62L18 62A18 18 0 0 1 0 44L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="3.6" clip-path="url(#clip37)"/>
+            <g transform="translate(14, 12)">
+              <g transform="translate(0, 7)">
+                <rect width="24" height="24" rx="12" ry="12" fill="#FFFFFF"/>
+                <path d="M12 0L12 0A12 12 0 0 1 24 12L24 12A12 12 0 0 1 12 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip38)"/>
+              </g>
+              <g transform="translate(36, 0)">
+                <g>
+                  <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">Finish journal draft</text>
+                </g>
+                <g transform="translate(0, 22)">
+                  <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Today · 10:00 AM</text>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(356, 20)">
+              <rect width="42" height="22" rx="11" ry="11" fill="#E1E7FD"/>
+              <path d="M11 0L31 0A11 11 0 0 1 42 11L42 11A11 11 0 0 1 31 22L11 22A11 11 0 0 1 0 11L0 11A11 11 0 0 1 11 0Z" fill="none" stroke="#171714" stroke-width="2.4" clip-path="url(#clip39)"/>
+              <g transform="translate(9, 4)">
+                <text x="0" y="10" font-family="DM Sans" font-size="10" font-weight="700" fill="#171714">Work</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(116, 0)">
+            <g filter="url(#fx40)">
+              <rect width="412" height="62" rx="18" ry="18" fill="#FFFFFF"/>
+              <path d="M18 0L394 0A18 18 0 0 1 412 18L412 44A18 18 0 0 1 394 62L18 62A18 18 0 0 1 0 44L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="3.6" clip-path="url(#clip41)"/>
+              <g transform="translate(14, 12)">
+                <g transform="translate(0, 7)">
+                  <rect width="24" height="24" rx="12" ry="12" fill="#171714"/>
+                  <path d="M12 0L12 0A12 12 0 0 1 24 12L24 12A12 12 0 0 1 12 24L12 24A12 12 0 0 1 0 12L0 12A12 12 0 0 1 12 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip42)"/>
+                  <g transform="translate(5, 5)">
+                    <path d="M2.92 7.29L5.72 9.92L11.08 4.38" fill="none" stroke="#D9F473" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                </g>
+                <g transform="translate(36, 0)">
+                  <g>
+                    <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#8D8B80" text-decoration="line-through">Read 20 pages</text>
+                  </g>
+                  <g transform="translate(0, 22)">
+                    <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Completed</text>
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(332, 20)">
+                <rect width="66" height="22" rx="11" ry="11" fill="#ECFBC0"/>
+                <path d="M11 0L55 0A11 11 0 0 1 66 11L66 11A11 11 0 0 1 55 22L11 22A11 11 0 0 1 0 11L0 11A11 11 0 0 1 11 0Z" fill="none" stroke="#171714" stroke-width="2.4" clip-path="url(#clip43)"/>
+                <g transform="translate(9, 4)">
+                  <text x="0" y="10" font-family="DM Sans" font-size="10" font-weight="700" fill="#171714">Personal</text>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(924, 0)">
+        <rect width="616" height="303" rx="26" ry="26" fill="#FFFFFF"/>
+        <path d="M26 0L590 0A26 26 0 0 1 616 26L616 277A26 26 0 0 1 590 303L26 303A26 26 0 0 1 0 277L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip44)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Calendar Day Strip &amp; Encouraging Notes</text>
+        </g>
+        <g transform="translate(24, 63)">
+          <g>
+            <g transform="translate(0, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#ECFBC0"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip45)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">21</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#5F5E55">Mon</text>
+              </g>
+            </g>
+            <g transform="translate(51.83, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#ECFBC0"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip46)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">22</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#5F5E55">Tue</text>
+              </g>
+            </g>
+            <g transform="translate(103.67, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#ECFBC0"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip47)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">23</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#5F5E55">Wed</text>
+              </g>
+            </g>
+            <g transform="translate(155.5, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#171714"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip48)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#FFFFFF">24</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#D9F473">Thu</text>
+              </g>
+            </g>
+            <g transform="translate(207.33, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#EFEFE7"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip49)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">25</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#5F5E55">Fri</text>
+              </g>
+            </g>
+            <g transform="translate(259.17, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#EFEFE7"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip50)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">26</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#5F5E55">Sat</text>
+              </g>
+            </g>
+            <g transform="translate(311, 2)">
+              <rect width="46" height="58" rx="16" ry="16" fill="#EFEFE7"/>
+              <path d="M16 0L30 0A16 16 0 0 1 46 16L46 42A16 16 0 0 1 30 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#171714" stroke-width="2.6" clip-path="url(#clip51)"/>
+              <g transform="translate(14.5, 10.5)">
+                <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">27</text>
+              </g>
+              <g transform="translate(13.5, 32.5)">
+                <text x="0" y="10.5" font-family="DM Sans" font-size="10.5" font-weight="500" fill="#5F5E55">Sun</text>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(24, 179)">
+          <g>
+            <rect width="560" height="74" rx="18" ry="18" fill="#ECFBC0"/>
+            <path d="M18 0L542 0A18 18 0 0 1 560 18L560 56A18 18 0 0 1 542 74L18 74A18 18 0 0 1 0 56L0 18A18 18 0 0 1 18 0Z" fill="none" stroke="#171714" stroke-width="3.6" clip-path="url(#clip52)"/>
+            <g transform="translate(14, 25)">
+              <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#F8DF7B" stroke="#171714" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g transform="translate(50, 14)">
+              <g>
+                <text x="0" y="19" font-family="Caveat" font-size="19" font-weight="700" fill="#171714">You&apos;re doing great — keep the streak rolling!</text>
+              </g>
+              <g transform="translate(0, 29)">
+                <text x="0" y="12" font-family="DM Sans" font-size="12" fill="#5F5E55">Gentle microcopy celebrates small wins without clutter.</text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,90 @@
+sequenceDiagram
+    autonumber
+    actor User
+    participant App as "📱 Expo App"
+    participant SecureStore as "🔐 SecureStore"
+    participant API as "☁️ Spring Boot API"
+    participant AuthService as "🔑 Auth Service"
+    participant Redis as "⚡ Redis"
+    participant PG as "🗄️ PostgreSQL"
+
+    Note over User, PG: REGISTRATION
+    User->>App: Enter email, password, name
+    App->>API: POST /api/v1/auth/register
+    API->>AuthService: Validate + hash password (BCrypt)
+    AuthService->>PG: INSERT user (verified=false)
+    PG-->>AuthService: User created
+    AuthService->>API: Generate verification token
+    API->>Email: Send verification email
+    API-->>App: 201 Created {userId, message}
+    App->>User: "Check email to verify"
+
+    Note over User, PG: EMAIL VERIFICATION
+    User->>Email: Click verification link
+    Email->>API: GET /api/v1/auth/verify?token=xyz
+    API->>AuthService: Validate token, mark user verified
+    AuthService->>PG: UPDATE user SET verified=true
+    API-->>User: Redirect to app (deep link) with success
+
+    Note over User, PG: LOGIN
+    User->>App: Enter email, password
+    App->>API: POST /api/v1/auth/login
+    API->>AuthService: Verify credentials (BCrypt)
+    alt Invalid Credentials
+        API-->>App: 401 Unauthorized
+        App->>User: Show error
+    else Valid Credentials
+        AuthService->>Redis: Store refresh token (TTL 30d)
+        AuthService-->>API: {accessToken, refreshToken, user}
+        API-->>App: 200 OK {tokens, user}
+        App->>SecureStore: Save accessToken, refreshToken
+        App->>User: Navigate to Home
+    end
+
+    Note over User, PG: ACCESS PROTECTED RESOURCE
+    App->>API: GET /api/v1/tasks\nAuthorization: Bearer <accessToken>
+    API->>AuthService: Validate JWT (signature, expiry, claims)
+    alt Token Expired
+        API-->>App: 401 Token Expired
+        App->>SecureStore: Get refreshToken
+        App->>API: POST /api/v1/auth/refresh\n{refreshToken}
+        API->>AuthService: Validate refresh token in Redis
+        AuthService->>Redis: DELETE old, STORE new (rotation)
+        AuthService-->>API: New {accessToken, refreshToken}
+        API-->>App: 200 OK {tokens}
+        App->>SecureStore: Update tokens
+        App->>API: Retry original request with new token
+    else Token Valid
+        API->>PG: Query user data
+        PG-->>API: Data
+        API-->>App: 200 OK {data}
+    end
+
+    Note over User, PG: LOGOUT
+    User->>App: Tap "Sign Out"
+    App->>SecureStore: Get refreshToken
+    App->>API: POST /api/v1/auth/logout\n{refreshToken}
+    API->>AuthService: Invalidate refresh token in Redis
+    AuthService->>Redis: DEL refreshToken
+    API-->>App: 200 OK
+    App->>SecureStore: Clear all tokens
+    App->>LocalDB: Clear user-scoped data (optional)
+    App->>User: Navigate to Login
+
+    Note over User, PG: PASSWORD RESET
+    User->>App: "Forgot Password"
+    App->>API: POST /api/v1/auth/forgot-password {email}
+    API->>AuthService: Generate reset token (TTL 1h)
+    AuthService->>PG: Store reset token
+    API->>Email: Send reset link
+    API-->>App: 200 OK
+    User->>Email: Click reset link
+    Email->>App: Deep link /reset-password?token=xyz
+    App->>User: Show new password form
+    User->>App: Enter new password
+    App->>API: POST /api/v1/auth/reset-password {token, password}
+    API->>AuthService: Validate token, hash new password
+    AuthService->>PG: UPDATE password, invalidate sessions
+    AuthService->>Redis: FLUSH user refresh tokens
+    API-->>App: 200 OK
+    App->>User: "Password updated, please login"

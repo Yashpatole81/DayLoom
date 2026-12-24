@@ -1,0 +1,138 @@
+flowchart TB
+    subgraph UserActions["👤 User Actions"]
+        UA1["Create Task\nQuick Add / Form"]
+        UA2["Complete Task\nSwipe / Tap"]
+        UA3["Create Habit\nWizard"]
+        UA4["Complete Habit\nTap Ring / Calendar"]
+        UA5["Plan Day\nDrag Task → Timeline"]
+        UA6["Start Focus\nTap Focus Button"]
+        UA7["View Insights\nOpen Tab"]
+        UA8["Change Settings\nToggle / Picker"]
+    end
+
+    subgraph UI["🖥️ UI Layer (React Native)"]
+        direction TB
+        Screens["Screens & Modals\nHandle gestures, input\nValidate with Zod\nDispatch to hooks"]
+        Hooks["Custom Hooks\nuseCreateTask, useCompleteHabit\nuseUpsertTimeBlock, useStartFocus\nEncapsulate mutations + optimistic"]
+    end
+
+    subgraph State["🧠 State Management"]
+        direction TB
+        Optimistic["Optimistic Store (Zustand)\nImmediate UI update\nRollback on error\nKey: entityType + id"]
+        QueryCache["TanStack Query Cache\nServer state\nStale-while-revalidate\nInvalidation on mutation"]
+        LocalDB["WatermelonDB / SQLite\nPersistent local copy\nDirty flags for sync\nOffline-first read"]
+        AuthStore["Auth Context\nTokens + user profile\nSecureStore persisted"]
+    end
+
+    subgraph Mutations["✏️ Mutations (Write Path)"]
+        direction TB
+        TaskMut["Task Mutations\ncreateTask, updateTask, deleteTask\ncompleteTask, bulkUpdate"]
+        HabitMut["Habit Mutations\ncreateHabit, updateHabit\ncompleteHabit, uncompleteHabit"]
+        PlannerMut["Planner Mutations\nupsertTimeBlock, bulkUpsert\nupdateSettings"]
+        FocusMut["Focus Mutations\nstartSession, pauseSession\ncompleteSession"]
+        AuthMut["Auth Mutations\nlogin, register, refresh, logout"]
+        SyncMut["Sync Mutations\npushChanges, pullChanges\nresolveConflict"]
+    end
+
+    subgraph API["🌐 API Layer"]
+        direction TB
+        Client["ApiClient (axios)\nInterceptors: auth, error, retry\nBase URL + timeout"]
+        Endpoints["REST Endpoints\nPOST/GET/PATCH/DELETE\n/api/v1/tasks, /habits, /planner\n/focus, /insights, /sync, /auth"]
+    end
+
+    subgraph Server["☁️ Server Processing"]
+        direction TB
+        Validation["Validation\nZod/Jakarta Bean Validation\nRequest DTOs\n400 on invalid"]
+        AuthZ["Authorization\nJWT validation\nUser scope enforcement\nResource ownership check"]
+        Business["Business Logic\nTaskService, HabitService\nPlannerService, FocusService\nStreakCalc, ConflictResolver"]
+        Persistence["Persistence\nJPA Repositories\nTransactional\nOptimistic locking (version)"]
+        Events["Domain Events\nTaskCompleted, HabitStreakChanged\nFocusSessionEnded\n→ Async handlers (notifications, analytics)"]
+    end
+
+    subgraph Data["🗄️ Data Layer"]
+        direction TB
+        PG[(PostgreSQL\nPrimary tables\nPartitioned habit_completions\nIndexes for query patterns)]
+        Redis[(Redis\nSessions, rate limits\nCache: insights aggregations\nPub/Sub for real-time)]
+        Blob[(S3-compatible\nAvatars, attachments\nPresigned URLs)]
+    end
+
+    subgraph Sync["🔄 Sync Engine"]
+        direction TB
+        Push["Push Changes\nClient → Server\nBatch dirty entities\nConflict detection"]
+        Pull["Pull Changes\nServer → Client\nDelta since lastSync\nApply to local DB"]
+        Resolve["Conflict Resolution\nStrategies per entity\nField-level merge\nUser prompt for complex"]
+        Background["Background Sync\nexpo-background-fetch\nPush notification trigger\nPeriodic + on connectivity"]
+    end
+
+    subgraph External["🔗 External"]
+        PushNotif["Push Notifications\nHabit reminders\nTask due alerts\nFocus session end"]
+        Email["Email\nVerification\nPassword reset\nWeekly digest"]
+        Billing["Subscriptions\nRevenueCat/Stripe\nWebhook → premium status"]
+        Analytics["Analytics\nPostHog\nPrivacy-first events\nFeature adoption"]
+    end
+
+    %% Flow Connections
+    UserActions --> Screens
+    Screens --> Hooks
+    Hooks --> Optimistic
+    Hooks --> QueryCache
+    Hooks --> Mutations
+
+    Optimistic --> LocalDB
+    Mutations --> Client
+    Client --> Endpoints
+    Endpoints --> Validation
+    Validation --> AuthZ
+    AuthZ --> Business
+    Business --> Persistence
+    Persistence --> PG
+    Business --> Redis
+    Business --> Blob
+    Business --> Events
+    Events --> PushNotif
+    Events --> Email
+    Events --> Analytics
+
+    %% Sync Flow
+    LocalDB -.-> Push
+    Push --> Endpoints
+    Endpoints --> SyncMut
+    SyncMut --> Business
+    Business --> Resolve
+    Resolve --> PG
+    Pull --> Endpoints
+    Pull --> LocalDB
+    Background --> Push
+    Background --> Pull
+
+    %% Auth Flow
+    AuthMut --> Client
+    AuthStore --> Client
+
+    %% Query Flow
+    QueryCache --> Client
+    Client --> Endpoints
+    Endpoints --> Business
+    Business --> PG
+    Business --> Redis
+
+    %% Styling
+    classDef user fill:#fff7ed,stroke:#ea580c,stroke-width:2px
+    classDef ui fill:#fef3c7,stroke:#f59e0b
+    classDef state fill:#dbeafe,stroke:#3b82f6
+    classDef mut fill:#fce7f3,stroke:#ec4899
+    classDef api fill:#e0e7ff,stroke:#6366f1
+    classDef server fill:#d1fae5,stroke:#10b981
+    classDef data fill:#f3f4f6,stroke:#6b7280
+    classDef sync fill:#fdf4ff,stroke:#a855f7
+    classDef ext fill:#ecfdf5,stroke:#059669
+
+    class UA1,UA2,UA3,UA4,UA5,UA6,UA7,UA8 user
+    class Screens,Hooks ui
+    class Optimistic,QueryCache,LocalDB,AuthStore state
+    class TaskMut,HabitMut,PlannerMut,FocusMut,AuthMut,SyncMut mut
+    class Client,Endpoints api
+    class Validation,AuthZ,Business,Persistence,Events server
+    class PG,Redis,Blob data
+    class Push,Pull,Resolve,Background sync
+    class PushNotif,Email,Billing,Analytics ext

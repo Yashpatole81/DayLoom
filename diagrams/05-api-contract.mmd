@@ -1,0 +1,120 @@
+flowchart LR
+    subgraph Client["📱 Client"]
+        direction TB
+        ApiClient["ApiClient\naxios + interceptors"]
+        AuthInterceptor["AuthInterceptor\n- Attach Bearer token\n- Handle 401 → refresh\n- Retry once"]
+        ErrorInterceptor["ErrorInterceptor\n- Normalize errors\n- Toast user-facing\n- Log to analytics"]
+        SyncClient["SyncClient\n- pushChanges()\n- pullChanges()\n- resolveConflict()"]
+    end
+
+    subgraph Gateway["🌐 API Gateway / Spring Boot"]
+        direction TB
+        Router["Router\n/api/v1/*"]
+        AuthFilter["JwtAuthFilter\n- Validate access token\n- Extract userId → request attr"]
+        RateLimit["RateLimiter\n- 100 req/min per user\n- Burst allowance"]
+        Cors["CORS Config\n- Allow app origins\n- Credentials: true"]
+    end
+
+    subgraph Controllers["🎮 Controllers"]
+        direction TB
+        AuthCtrl["AuthController\nPOST /auth/register\nPOST /auth/login\nPOST /auth/refresh\nPOST /auth/logout\nPOST /auth/forgot-password\nPOST /auth/reset-password\nGET /auth/verify"]
+        UserCtrl["UserController\nGET /users/me\nPATCH /users/me\nDELETE /users/me\nGET /users/me/preferences\nPATCH /users/me/preferences"]
+        TaskCtrl["TaskController\nGET /tasks\nPOST /tasks\nGET /tasks/{id}\nPATCH /tasks/{id}\nDELETE /tasks/{id}\nPOST /tasks/bulk\nGET /tasks/search\nGET /tasks/overdue\nGET /tasks/upcoming"]
+        HabitCtrl["HabitController\nGET /habits\nPOST /habits\nGET /habits/{id}\nPATCH /habits/{id}\nDELETE /habits/{id}\nPOST /habits/{id}/complete\nPOST /habits/{id}/uncomplete\nGET /habits/{id}/completions\nGET /habits/{id}/streak\nGET /habits/stats"]
+        PlannerCtrl["PlannerController\nGET /planner/{date}\nPUT /planner/{date}\nPOST /planner/bulk\nGET /planner/range\nGET /planner/templates\nPOST /planner/templates\nGET /planner/settings\nPATCH /planner/settings"]
+        FocusCtrl["FocusController\nPOST /focus/start\nPOST /focus/{id}/pause\nPOST /focus/{id}/complete\nGET /focus/history\nGET /focus/stats"]
+        InsightCtrl["InsightController\nGET /insights/overview\nGET /insights/habits\nGET /insights/tasks\nGET /insights/focus\nGET /insights/export"]
+        SyncCtrl["SyncController\nPOST /sync/push\nGET /sync/pull\nPOST /sync/resolve\nGET /sync/status\nPOST /sync/force-full"]
+        SubscriptionCtrl["SubscriptionController\nGET /subscriptions/status\nPOST /subscriptions/verify\nGET /subscriptions/products\nPOST /subscriptions/restore"]
+    end
+
+    subgraph Services["⚙️ Domain Services"]
+        direction TB
+        AuthSvc["AuthService\n- register()\n- login()\n- refreshTokens()\n- requestPasswordReset()\n- resetPassword()\n- verifyEmail()"]
+        UserSvc["UserService\n- getProfile()\n- updateProfile()\n- deleteAccount()\n- updatePreferences()"]
+        TaskSvc["TaskService\n- create()\n- update()\n- delete()\n- list(filters)\n- search(query)\n- bulkUpsert()\n- getOverdue()\n- getUpcoming()\n- parseNaturalLanguage()"]
+        HabitSvc["HabitService\n- create()\n- update()\n- delete()\n- complete()\n- uncomplete()\n- getCompletions()\n- calculateStreak()\n- getStats()\n- getHeatmapData()"]
+        PlannerSvc["PlannerService\n- getDay()\n- upsertDay()\n- bulkUpsert()\n- getRange()\n- suggestBlocks()\n- detectConflicts()\n- getTemplates()"]
+        FocusSvc["FocusService\n- startSession()\n- pauseSession()\n- completeSession()\n- getHistory()\n- getStats()"]
+        InsightSvc["InsightService\n- getOverview()\n- getHabitInsights()\n- getTaskInsights()\n- getFocusInsights()\n- exportData()\n- calculateProductivityScore()"]
+        SyncSvc["SyncService\n- pushChanges()\n- pullChanges()\n- resolveConflict()\n- getStatus()\n- forceFullSync()\n- ConflictResolver (strategy per entity)"]
+        SubscriptionSvc["SubscriptionService\n- verifyReceipt()\n- getStatus()\n- getProducts()\n- restorePurchases()\n- webhookHandler()"]
+    end
+
+    subgraph Repos["🗄️ Repositories"]
+        direction TB
+        UserRepo["UserRepository"]
+        SessionRepo["SessionRepository"]
+        TaskRepo["TaskRepository"]
+        HabitRepo["HabitRepository"]
+        CompletionRepo["HabitCompletionRepository"]
+        TimeBlockRepo["TimeBlockRepository"]
+        FocusRepo["FocusSessionRepository"]
+        TagRepo["TagRepository"]
+        ContextRepo["ContextRepository"]
+        SubRepo["SubscriptionRepository"]
+        DeviceRepo["DeviceRepository"]
+    end
+
+    %% Connections
+    ApiClient --> AuthInterceptor
+    ApiClient --> ErrorInterceptor
+    ApiClient --> SyncClient
+
+    AuthInterceptor --> Router
+    ErrorInterceptor --> Router
+    SyncClient --> Router
+
+    Router --> AuthFilter
+    AuthFilter --> RateLimit
+    RateLimit --> Cors
+    Cors --> Controllers
+
+    AuthCtrl --> AuthSvc
+    UserCtrl --> UserSvc
+    TaskCtrl --> TaskSvc
+    HabitCtrl --> HabitSvc
+    PlannerCtrl --> PlannerSvc
+    FocusCtrl --> FocusSvc
+    InsightCtrl --> InsightSvc
+    SyncCtrl --> SyncSvc
+    SubscriptionCtrl --> SubscriptionSvc
+
+    AuthSvc --> UserRepo
+    AuthSvc --> SessionRepo
+    UserSvc --> UserRepo
+    TaskSvc --> TaskRepo
+    TaskSvc --> TagRepo
+    TaskSvc --> ContextRepo
+    HabitSvc --> HabitRepo
+    HabitSvc --> CompletionRepo
+    HabitSvc --> TagRepo
+    HabitSvc --> ContextRepo
+    PlannerSvc --> TimeBlockRepo
+    PlannerSvc --> TaskRepo
+    PlannerSvc --> HabitRepo
+    FocusSvc --> FocusRepo
+    FocusSvc --> TaskRepo
+    InsightSvc --> TaskRepo
+    InsightSvc --> HabitRepo
+    InsightSvc --> CompletionRepo
+    InsightSvc --> FocusRepo
+    SyncSvc --> TaskRepo
+    SyncSvc --> HabitRepo
+    SyncSvc --> CompletionRepo
+    SyncSvc --> TimeBlockRepo
+    SubscriptionSvc --> SubRepo
+    SubscriptionSvc --> DeviceRepo
+
+    %% Data flow annotations
+    classDef client fill:#fef3c7,stroke:#f59e0b
+    classDef gateway fill:#dbeafe,stroke:#3b82f6
+    classDef ctrl fill:#fce7f3,stroke:#ec4899
+    classDef svc fill:#d1fae5,stroke:#10b981
+    classDef repo fill:#e0e7ff,stroke:#6366f1
+
+    class ApiClient,AuthInterceptor,ErrorInterceptor,SyncClient client
+    class Router,AuthFilter,RateLimit,Cors gateway
+    class AuthCtrl,UserCtrl,TaskCtrl,HabitCtrl,PlannerCtrl,FocusCtrl,InsightCtrl,SyncCtrl,SubscriptionCtrl ctrl
+    class AuthSvc,UserSvc,TaskSvc,HabitSvc,PlannerSvc,FocusSvc,InsightSvc,SyncSvc,SubscriptionSvc svc
+    class UserRepo,SessionRepo,TaskRepo,HabitRepo,CompletionRepo,TimeBlockRepo,FocusRepo,TagRepo,ContextRepo,SubRepo,DeviceRepo repo

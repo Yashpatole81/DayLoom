@@ -1,0 +1,140 @@
+<svg viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="812" fill="#FFFCF6"/>
+
+  <!-- Status Bar -->
+  <rect width="375" height="48" fill="#FFFCF6"/>
+  <text x="20" y="32" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">9:41</text>
+  <text x="320" y="32" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">🔋 87%</text>
+
+  <!-- Top Safe Area -->
+  <rect x="0" y="48" width="375" height="44" fill="#FFFCF6"/>
+
+  <!-- Navigation Bar -->
+  <g transform="translate(0, 92)">
+    <rect width="375" height="56" fill="#FFFCF6" stroke="#E0DBD1" stroke-width="0.5"/>
+    <text x="24" y="36" font-family="DM Sans" font-size="28" font-weight="700" fill="#252525" letter-spacing="-0.5px">Settings</text>
+    <g transform="translate(280, 16)">
+      <rect width="72" height="36" rx="12" fill="#F5F0E6"/>
+      <text x="36" y="25" font-family="DM Sans" font-size="13" font-weight="500" fill="#89857E" text-anchor="middle">✓ Done</text>
+    </g>
+  </g>
+
+  <!-- Settings Sections -->
+  <g transform="translate(24, 160)">
+    <!-- Account Section -->
+    <g transform="translate(0, 0)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">👤 Account</text>
+      <text x="290" y="46" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="end">Alex Chen</text>
+      <line x1="20" y1="52" x2="307" y2="52" stroke="#E0DBD1" stroke-width="0.5"/>
+      <text x="20" y="68" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">alex.chen@email.com</text>
+    </g>
+
+    <!-- Sync Section -->
+    <g transform="translate(0, 92)">
+      <text x="0" y="16" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" letter-spacing="0.5px">SYNC & DATA</text>
+    </g>
+
+    <g transform="translate(0, 120)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">☁️ iCloud Sync</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Sync across all your devices</text>
+      <!-- Toggle -->
+      <rect x="285" y="34" width="42" height="24" rx="12" fill="#B8D1B0"/>
+      <circle cx="313" cy="46" r="10" fill="#FFFFFF" filter="drop-shadow(0 1px 3px rgba(0,0,0,0.2))"/>
+    </g>
+
+    <g transform="translate(0, 212)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">🔄 Auto Backup</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Daily backup at 2:00 AM</text>
+      <rect x="285" y="34" width="42" height="24" rx="12" fill="#B8D1B0"/>
+      <circle cx="313" cy="46" r="10" fill="#FFFFFF" filter="drop-shadow(0 1px 3px rgba(0,0,0,0.2))"/>
+    </g>
+
+    <g transform="translate(0, 304)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">📊 Analytics Sharing</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Help improve DayLoom (anonymous)</text>
+      <rect x="285" y="34" width="42" height="24" rx="12" fill="#E0DBD1"/>
+      <circle cx="297" cy="46" r="10" fill="#FFFFFF" filter="drop-shadow(0 1px 3px rgba(0,0,0,0.2))"/>
+    </g>
+
+    <!-- Notifications Section -->
+    <g transform="translate(0, 396)">
+      <text x="0" y="16" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" letter-spacing="0.5px">NOTIFICATIONS</text>
+    </g>
+
+    <g transform="translate(0, 424)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">🔔 Push Notifications</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Reminders, streaks, insights</text>
+      <rect x="285" y="34" width="42" height="24" rx="12" fill="#B8D1B0"/>
+      <circle cx="313" cy="46" r="10" fill="#FFFFFF" filter="drop-shadow(0 1px 3px rgba(0,0,0,0.2))"/>
+    </g>
+
+    <g transform="translate(0, 516)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">⏰ Smart Reminders</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">AI-suggested timing based on habits</text>
+      <rect x="285" y="34" width="42" height="24" rx="12" fill="#B8D1B0"/>
+      <circle cx="313" cy="46" r="10" fill="#FFFFFF" filter="drop-shadow(0 1px 3px rgba(0,0,0,0.2))"/>
+    </g>
+
+    <g transform="translate(0, 608)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">🎉 Celebration Animations</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Confetti on streak milestones</text>
+      <rect x="285" y="34" width="42" height="24" rx="12" fill="#B8D1B0"/>
+      <circle cx="313" cy="46" r="10" fill="#FFFFFF" filter="drop-shadow(0 1px 3px rgba(0,0,0,0.2))"/>
+    </g>
+
+    <!-- Appearance Section -->
+    <g transform="translate(0, 700)">
+      <text x="0" y="16" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" letter-spacing="0.5px">APPEARANCE</text>
+    </g>
+
+    <g transform="translate(0, 728)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">🎨 Theme</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Light, Dark, System</text>
+      <text x="290" y="46" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="end">System</text>
+      <text x="290" y="64" font-family="DM Sans" font-size="11" font-weight="400" fill="#89857E" text-anchor="end">▼</text>
+    </g>
+
+    <!-- Advanced Section -->
+    <g transform="translate(0, 820)">
+      <text x="0" y="16" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" letter-spacing="0.5px">ADVANCED</text>
+    </g>
+
+    <g transform="translate(0, 848)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">📤 Export Data</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">JSON, CSV, or PDF backup</text>
+      <text x="290" y="46" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="end">▶</text>
+    </g>
+
+    <g transform="translate(0, 940)">
+      <rect width="327" height="72" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.05))"/>
+      <text x="20" y="46" font-family="DM Sans" font-size="16" font-weight="600" fill="#E8C3C3">🗑️ Delete Account</text>
+      <text x="20" y="64" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Permanently remove all data</text>
+      <text x="290" y="46" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="end">▶</text>
+    </g>
+
+    <!-- Version -->
+    <text x="163.5" y="1030" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E" text-anchor="middle">DayLoom v2.4.1 • Build 2024.12</text>
+  </g>
+
+  <!-- Bottom Navigation -->
+  <g transform="translate(0, 770)">
+    <rect width="375" height="42" fill="#FFFCF6" stroke="#E0DBD1" stroke-width="0.5"/>
+    <text x="61.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Home</text>
+    <text x="131.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Tasks</text>
+    <text x="187.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Planner</text>
+    <text x="300" y="28" font-family="DM Sans" font-size="13" font-weight="600" fill="#252525" text-anchor="middle">Insights</text>
+  </g>
+
+  <!-- Home Indicator -->
+  <rect x="157.5" y="800" width="60" height="5" rx="2.5" fill="#D0CBC1"/>
+</svg>

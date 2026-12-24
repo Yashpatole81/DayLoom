@@ -1,0 +1,87 @@
+flowchart TB
+    subgraph App["📱 DayLoom Component Hierarchy"]
+        direction TB
+
+        subgraph Root["🌳 Root Layout"]
+            AppRoot["AppRoot\n- Providers: Auth, Theme, Sync, QueryClient\n- Navigation: Expo Router\n- Global: GestureHandlerRootView\n- ErrorBoundary + LogRocket/Sentry"]
+            AppRoot --> Navigation["NavigationContainer\n- Tabs + Stacks + Modals\n- Deep link handling"]
+        end
+
+        subgraph DesignSystem["🎨 Design System (components/ui)"]
+            direction TB
+            Primitive["Primitives\n- Box, Text, Pressable\n- Spacer, Divider\n- VisuallyHidden"]
+            Primitive --> Typography["Typography\n- Heading1-4, Body, Caption\n- Label, Mono, Handwritten\n- Font variants: DM Sans, Nunito, Caveat, Roboto Mono"]
+            Primitive --> Button["Button\n- Variants: primary, secondary, ghost, danger\n- Sizes: sm, md, lg\n- States: loading, disabled\n- Icon + label support"]
+            Primitive --> Input["Input\n- TextInput, TextArea\n- Label, error, helper\n- Affix: prefix/suffix icons\n- Controlled + uncontrolled"]
+            Primitive --> Card["Card\n- Elevated, Outlined, Filled\n- Header, Content, Footer\n- Pressable variant"]
+            Primitive --> Badge["Badge\n- Dot, Pill, Count\n- Colors: semantic + custom\n- Removable variant"]
+            Primitive --> Avatar["Avatar\n- Image, Initials, Fallback\n- Sizes: xs, sm, md, lg, xl\n- Group (overlapping)"]
+            Primitive --> Toggle["Toggle\n- Switch, Checkbox, Radio\n- Segmented control\n- Label + description"]
+            Primitive --> Slider["Slider\n- Single, Range\n- Marks, steps\n- Discrete/continuous"]
+            Primitive --> Modal["Modal\n- BottomSheet, Centered, FullScreen\n- Backdrop blur, drag handle\n- Keyboard aware"]
+            Primitive --> Toast["Toast\n- Success, Error, Warning, Info\n- Action button, dismissible\n- Queue management"]
+            Primitive --> Tooltip["Tooltip\n- Hover/long-press trigger\n- Positions: 12 directions\n- Arrow, rich content"]
+        end
+
+        subgraph Composite["🧩 Composite Components (components/composite)"]
+            direction TB
+            Task["Task Components\n- TaskItem (swipeable)\n- TaskList (virtualized)\n- TaskForm (create/edit)\n- TaskDetailModal\n- SubtaskList\n- TaskFilterBar\n- TaskSortMenu\n- TaskEmptyState"]
+            Habit["Habit Components\n- HabitCard (today)\n- HabitRing (progress)\n- HabitCalendar (heatmap)\n- HabitStreakDisplay\n- HabitFrequencyBuilder\n- HabitCompletionToggle\n- HabitList\n- HabitDetailModal"]
+            Planner["Planner Components\n- PlannerTimeline (6am-12am)\n- TimeBlock (draggable, resizable)\n- TimeSlot (30min grid)\n- ConflictIndicator\n- PlannerDayPicker\n- PlannerTemplateSelector\n- FocusModeOverlay\n- FocusTimer"]
+            Insight["Insight Components\n- InsightDashboard\n- ChartContainer (Skia wrapper)\n- LineChart, BarChart, DonutChart\n- HeatmapCalendar\n- StatCard\n- InsightCard (NL summary)\n- DateRangePicker\n- ExportDialog"]
+            QuickAdd["Quick Add Components\n- QuickAddModal\n- NLPInput (debounced)\n- ParsePreview (real-time)\n- SuggestionChips\n- QuickAddHistory"]
+            Settings["Settings Components\n- SettingsSection\n- SettingsRow (toggle, nav, action)\n- ThemeSelector\n- AccentColorPicker\n- NotificationToggles\n- SyncStatusDisplay\n- DangerZone"]
+        end
+
+        subgraph Screens["📱 Screen Components (app/(tabs) + modals)"]
+            direction TB
+            HomeScreen["HomeScreen\n- Hero: Greeting + date\n- FocusCard (active/next)\n- UpcomingTasks (horizontal scroll)\n- HabitRings (today, 3 max)\n- QuickAddFAB\n- PullToRefreshSync"]
+            TasksScreen["TasksScreen\n- SegmentedControl: Today|Upcoming|Someday|Overdue\n- FilterBar: Context|Tag|Priority\n- TaskList (FlashList)\n- FloatingActionButton → QuickAdd"]
+            HabitsScreen["HabitsScreen\n- TodayHabits (completable cards)\n- HabitCalendar (month grid)\n- StreakSummaryRow\n- AllHabitsList (collapsible)\n- FAB → HabitCreationWizard"]
+            PlannerScreen["PlannerScreen\n- DayPicker (week strip)\n- PlannerTimeline (GestureHandler)\n- Draggable: TaskItem → TimeBlock\n- Resizable: TimeBlock handles\n- FocusModeButton\n- TemplateButton"]
+            InsightsScreen["InsightsScreen\n- TabView: Overview|Habits|Tasks|Focus\n- Overview: StatCards + TrendChart\n- Habits: Heatmap + StreakChart\n- Tasks: CompletionRate + CategoryDonut\n- Focus: TimeDistribution + SessionsList\n- ExportButton"]
+            SettingsScreen["SettingsScreen\n- List: Sections → Rows\n- Account: Profile, Security, Subscription\n- Appearance: Theme, Accent, Density\n- Notifications: Types + Times\n- Sync: Status, Force Sync, Devices\n- Data: Export, Delete Account\n- About: Version, Legal, Credits"]
+        end
+
+        subgraph Hooks["🪝 Custom Hooks (hooks/)"]
+            direction TB
+            AuthHooks["Auth Hooks\n- useAuth()\n- useRequireAuth()\n- useUser()"]
+            DataHooks["Data Hooks\n- useTasks(filters)\n- useHabits()\n- usePlannerDay(date)\n- useInsights(range)\n- useFocusHistory()"]
+            MutationHooks["Mutation Hooks\n- useCreateTask()\n- useUpdateHabit()\n- useCompleteHabit()\n- useUpsertTimeBlock()\n- useStartFocus()"]
+            UIHooks["UI Hooks\n- useModal()\n- useBottomSheet()\n- useToast()\n- useTheme()\n- useSyncStatus()\n- useDebounce()\n- useKeyboard()\n- useSafeArea()"]
+            NLPHooks["NLP Hooks\n- useQuickAddParse()\n- useParseHistory()\n- useSuggestions()"]
+        end
+
+        subgraph Utils["🔧 Utilities (lib/)"]
+            direction TB
+            DateUtils["Date Utils\n- format, parse, relative\n- timezone handling\n- week/month boundaries\n- RRULE parsing"]
+            NLPUtils["NLP Utils\n- parseNaturalLanguage()\n- extractDateTime()\n- extractTagsContexts()\n- generateSuggestions()"]
+            SyncUtils["Sync Utils\n- generatePatch()\n- applyPatch()\n- resolveConflict()\n- computeDelta()"]
+            ChartUtils["Chart Utils\n- color scales\n- data transforms\n- accessibility labels\n- animation configs"]
+            StorageUtils["Storage Utils\n- secureGet/set\n- asyncGet/set\n- mmkvGet/set\n- migration helpers"]
+        end
+    end
+
+    %% Composition Relationships
+    DesignSystem --> Composite
+    Composite --> Screens
+    Hooks --> Screens
+    Hooks --> Composite
+    Utils --> Hooks
+    Utils --> Composite
+    Utils --> DesignSystem
+
+    %% Styling
+    classDef root fill:#fef3c7,stroke:#f59e0b,stroke-width:3px
+    classDef design fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+    classDef composite fill:#fce7f3,stroke:#ec4899
+    classDef screen fill:#d1fae5,stroke:#10b981,stroke-width:2px
+    classDef hook fill:#e0e7ff,stroke:#6366f1
+    classDef util fill:#f3f4f6,stroke:#6b7280
+
+    class AppRoot,Navigation root
+    class Primitive,Typography,Button,Input,Card,Badge,Avatar,Toggle,Slider,Modal,Toast,Tooltip design
+    class Task,Habit,Planner,Insight,QuickAdd,Settings composite
+    class HomeScreen,TasksScreen,HabitsScreen,PlannerScreen,InsightsScreen,SettingsScreen screen
+    class AuthHooks,DataHooks,MutationHooks,UIHooks,NLPHooks hook
+    class DateUtils,NLPUtils,SyncUtils,ChartUtils,StorageUtils util

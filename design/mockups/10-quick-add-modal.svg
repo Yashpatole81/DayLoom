@@ -1,0 +1,115 @@
+<svg viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Overlay -->
+  <rect width="375" height="812" fill="rgba(37,37,37,0.4)"/>
+
+  <!-- Modal Container -->
+  <g transform="translate(24, 180)">
+    <rect width="327" height="520" rx="24" fill="#FFFCF6" filter="drop-shadow(0 8px 32px rgba(37,37,37,0.15))"/>
+
+    <!-- Handle Bar -->
+    <rect x="143.5" y="16" width="40" height="5" rx="2.5" fill="#D0CBC1"/>
+
+    <!-- Title -->
+    <text x="163.5" y="64" font-family="DM Sans" font-size="22" font-weight="700" fill="#252525" text-anchor="middle">Quick Add</text>
+    <text x="163.5" y="90" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="middle">What's on your mind?</text>
+
+    <!-- Input Field -->
+    <g transform="translate(24, 108)">
+      <rect width="279" height="56" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1.5"/>
+      <text x="20" y="36" font-family="DM Sans" font-size="18" font-weight="400" fill="#252525">Buy groceries for dinner</text>
+      <text x="259" y="36" font-family="DM Sans" font-size="20" font-weight="400" fill="#89857E">🔍</text>
+    </g>
+
+    <!-- Smart Suggestions -->
+    <text x="24" y="194" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" letter-spacing="0.5px">SMART SUGGESTIONS</text>
+
+    <g transform="translate(24, 212)">
+      <!-- Task Suggestion -->
+      <g transform="translate(0, 0)">
+        <rect width="279" height="56" rx="16" fill="#F5F0E6"/>
+        <circle cx="24" cy="28" r="20" fill="#EBF4E8"/>
+        <text x="24" y="33" font-family="DM Sans" font-size="18" font-weight="400" text-anchor="middle">✓</text>
+        <text x="60" y="24" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">Create Task</text>
+        <text x="60" y="42" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Add to Inbox list</text>
+        <text x="265" y="33" font-family="DM Sans" font-size="18" font-weight="400" fill="#89857E" text-anchor="end">▶</text>
+      </g>
+
+      <!-- Habit Suggestion -->
+      <g transform="translate(0, 72)">
+        <rect width="279" height="56" rx="16" fill="#F5F0E6"/>
+        <circle cx="24" cy="28" r="20" fill="#FFF4E4"/>
+        <text x="24" y="33" font-family="DM Sans" font-size="18" font-weight="400" text-anchor="middle">🔁</text>
+        <text x="60" y="24" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">New Habit</text>
+        <text x="60" y="42" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Track daily, weekly, or custom</text>
+        <text x="265" y="33" font-family="DM Sans" font-size="18" font-weight="400" fill="#89857E" text-anchor="end">▶</text>
+      </g>
+
+      <!-- Focus Session Suggestion -->
+      <g transform="translate(0, 144)">
+        <rect width="279" height="56" rx="16" fill="#F5F0E6"/>
+        <circle cx="24" cy="28" r="20" fill="#EBF0F8"/>
+        <text x="24" y="33" font-family="DM Sans" font-size="18" font-weight="400" text-anchor="middle">🎯</text>
+        <text x="60" y="24" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">Start Focus</text>
+        <text x="60" y="42" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">25 min deep work session</text>
+        <text x="265" y="33" font-family="DM Sans" font-size="18" font-weight="400" fill="#89857E" text-anchor="end">▶</text>
+      </g>
+
+      <!-- Note Suggestion -->
+      <g transform="translate(0, 216)">
+        <rect width="279" height="56" rx="16" fill="#F5F0E6"/>
+        <circle cx="24" cy="28" r="20" fill="#F3EBF8"/>
+        <text x="24" y="33" font-family="DM Sans" font-size="18" font-weight="400" text-anchor="middle">📝</text>
+        <text x="60" y="24" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">Quick Note</text>
+        <text x="60" y="42" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Save a thought for later</text>
+        <text x="265" y="33" font-family="DM Sans" font-size="18" font-weight="400" fill="#89857E" text-anchor="end">▶</text>
+      </g>
+    </g>
+
+    <!-- Quick Actions Row -->
+    <text x="24" y="456" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" letter-spacing="0.5px">QUICK ACTIONS</text>
+
+    <g transform="translate(24, 472)">
+      <!-- Voice Input -->
+      <g transform="translate(0, 0)">
+        <rect width="75" height="75" rx="20" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+        <circle cx="37.5" cy="28" r="22" fill="#E8C3C3"/>
+        <text x="37.5" y="34" font-family="DM Sans" font-size="22" font-weight="400" text-anchor="middle">🎤</text>
+        <text x="37.5" y="62" font-family="DM Sans" font-size="12" font-weight="500" fill="#252525" text-anchor="middle">Voice</text>
+      </g>
+
+      <!-- Photo -->
+      <g transform="translate(92, 0)">
+        <rect width="75" height="75" rx="20" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+        <circle cx="37.5" cy="28" r="22" fill="#B8D1B0"/>
+        <text x="37.5" y="34" font-family="DM Sans" font-size="22" font-weight="400" text-anchor="middle">📷</text>
+        <text x="37.5" y="62" font-family="DM Sans" font-size="12" font-weight="500" fill="#252525" text-anchor="middle">Photo</text>
+      </g>
+
+      <!-- Scan Document -->
+      <g transform="translate(184, 0)">
+        <rect width="75" height="75" rx="20" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+        <circle cx="37.5" cy="28" r="22" fill="#F2D58A"/>
+        <text x="37.5" y="34" font-family="DM Sans" font-size="22" font-weight="400" text-anchor="middle">📄</text>
+        <text x="37.5" y="62" font-family="DM Sans" font-size="12" font-weight="500" fill="#252525" text-anchor="middle">Scan</text>
+      </g>
+    </g>
+
+    <!-- Cancel Button -->
+    <g transform="translate(24, 560)">
+      <rect width="279" height="52" rx="16" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1.5"/>
+      <text x="139.5" y="34" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525" text-anchor="middle">Cancel</text>
+    </g>
+  </g>
+
+  <!-- Bottom Navigation (dimmed) -->
+  <g transform="translate(0, 770)">
+    <rect width="375" height="42" fill="rgba(255,252,246,0.8)" stroke="#E0DBD1" stroke-width="0.5"/>
+    <text x="61.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Home</text>
+    <text x="131.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Tasks</text>
+    <text x="187.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Planner</text>
+    <text x="300" y="28" font-family="DM Sans" font-size="13" font-weight="600" fill="#252525" text-anchor="middle">Insights</text>
+  </g>
+
+  <!-- Home Indicator -->
+  <rect x="157.5" y="800" width="60" height="5" rx="2.5" fill="#D0CBC1"/>
+</svg>

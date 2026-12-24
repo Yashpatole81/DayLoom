@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Dayloom",
+    "slug": "dayloom",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "dayloom",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F7F3EA",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dayloom.app"
+    },
+    "android": {
+      "package": "com.dayloom.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F3EA"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,112 @@
+flowchart TB
+    subgraph App["📱 DayLoom Navigation (Expo Router)"]
+        direction TB
+
+        subgraph AuthStack["🔐 Auth Stack (Stack Navigator)"]
+            direction TB
+            Welcome["/ (Welcome)\n- Hero illustration\n- 'Get Started' → /auth/login"]
+            Login["/auth/login\n- Email/password form\n- 'Forgot?' → /auth/forgot-password\n- 'Sign up' → /auth/register"]
+            Register["/auth/register\n- Name, email, password\n- Terms/Privacy links\n- Success → /auth/verify-email"]
+            ForgotPassword["/auth/forgot-password\n- Email input\n- 'Back to login'"]
+            VerifyEmail["/auth/verify-email\n- 'Check your inbox'\n- Resend timer\n- Deep link handler"]
+            ResetPassword["/auth/reset-password\n- Token from deep link\n- New password + confirm\n- Success → /auth/login"]
+            Onboarding["/onboarding\n- 3 slides: Tasks, Habits, Planner\n- Permissions: Notifications\n- Complete → /(tabs)"]
+        end
+
+        subgraph MainTabs["🏠 Main Tabs (Tab Navigator)"]
+            direction TB
+            HomeTab["/(tabs)/home 🏠\n- Today's focus\n- Upcoming tasks\n- Habit rings (today)\n- Quick Add FAB\n- Pull-to-refresh sync"]
+            TasksTab["/(tabs)/tasks ✓\n- Segments: Today | Upcoming | Someday | Overdue\n- Group by: Context | Tag | Priority | None\n- Search + Filter bar\n- Swipe actions\n- Long press: multi-select"]
+            HabitsTab["/(tabs)/habits 🔥\n- Today's habits (completable)\n- Calendar heatmap (month view)\n- Streak cards\n- 'All Habits' list\n- Habit creation wizard"]
+            PlannerTab["/(tabs)/planner 📅\n- Timeline 6am-12am\n- Drag-drop tasks/habits\n- Focus mode button\n- Day picker (week strip)\n- Template selector"]
+            InsightsTab["/(tabs)/insights 📊\n- Tabs: Overview | Habits | Tasks | Focus\n- Charts (Skia)\n- Date range picker\n- Export button"]
+        end
+
+        subgraph Modals["📱 Modals (Presented over tabs)"]
+            direction TB
+            QuickAdd["QuickAddModal\n- Natural language input\n- Real-time parse preview\n- Suggestions chips\n- 'Add' → creates task\n- Swipe down to dismiss"]
+            TaskDetail["TaskDetailModal\n- Full task editing\n- Subtasks list\n- Tags/contexts chips\n- Due date picker\n- Recurring rule builder\n- Delete action"]
+            HabitDetail["HabitDetailModal\n- Streak visualization\n- Completion calendar\n- Frequency editor\n- Reminder settings\n- Archive/Delete"]
+            PlannerBlock["PlannerBlockEditor\n- Time picker (start/end)\n- Task/Habit/Focus/Break selector\n- Color picker\n- Flexible toggle\n- Conflict warning"]
+            FocusMode["FocusModeOverlay (Full Screen)\n- Large timer\n- Task name\n- Pause/Skip/Complete\n- Haptic on complete\n- Background: blur + accent"]
+            Settings["SettingsModal\n- Sections: Account, Appearance,\n  Notifications, Sync, Data, About\n- Theme selector\n- Accent color picker\n- Premium status\n- Danger zone"]
+        end
+
+        subgraph DeepLinks["🔗 Deep Link Handlers"]
+            direction TB
+            DLTask["dayloom://task/{id}\n→ TaskDetailModal"]
+            DLHabit["dayloom://habit/{id}\n→ HabitDetailModal"]
+            DLDate["dayloom://planner/{date}\n→ PlannerTab (navigate to date)"]
+            DLQuickAdd["dayloom://quick-add?text=...\n→ QuickAddModal (prefilled)"]
+            DLFocus["dayloom://focus/start?taskId=...\n→ FocusModeOverlay"]
+            DLWidget["dayloom://widget/{type}\n→ Relevant tab + scroll"]
+        end
+
+        subgraph Platform["📱 Platform Specific"]
+            direction TB
+            iOSWidgets["iOS Widgets\n- Lock Screen: Next task + streak\n- Home Screen: Habit ring (3 habits)\n- Tap → Deep link"]
+            AndroidWidgets["Android Widgets (Glance)\n- Home: Habit progress rings\n- Quick Settings Tile: Focus toggle\n- App Shortcuts: Add Task, Start Focus"]
+            iOSLiveActivity["Live Activity (iOS 16+)\n- Focus timer on Dynamic Island\n- Lock Screen progress\n- Ends on timer complete"]
+            Shortcuts["Shortcuts / App Intents\n- 'Add Task' → QuickAddModal\n- 'Complete Habit' → Background\n- 'Start Focus' → FocusModeOverlay"]
+        end
+    end
+
+    %% Navigation Flow
+    Welcome --> Login
+    Welcome --> Register
+    Login --> ForgotPassword
+    Login --> Register
+    Register --> VerifyEmail
+    ForgotPassword --> ResetPassword
+    VerifyEmail --> Onboarding
+    ResetPassword --> Login
+    Onboarding --> HomeTab
+
+    %% Tab Navigation (bidirectional)
+    HomeTab <--> TasksTab
+    HomeTab <--> HabitsTab
+    HomeTab <--> PlannerTab
+    HomeTab <--> InsightsTab
+
+    %% Modals from any tab
+    HomeTab -.-> QuickAdd
+    TasksTab -.-> TaskDetail
+    TasksTab -.-> QuickAdd
+    HabitsTab -.-> HabitDetail
+    HabitsTab -.-> QuickAdd
+    PlannerTab -.-> PlannerBlock
+    PlannerTab -.-> FocusMode
+    PlannerTab -.-> QuickAdd
+    InsightsTab -.-> Settings
+    HomeTab -.-> Settings
+
+    %% Deep Links
+    DLTask -.-> TaskDetail
+    DLHabit -.-> HabitDetail
+    DLDate -.-> PlannerTab
+    DLQuickAdd -.-> QuickAdd
+    DLFocus -.-> FocusMode
+    DLWidget -.-> HomeTab
+
+    %% Platform
+    iOSWidgets -.-> DLTask
+    iOSWidgets -.-> DLHabit
+    AndroidWidgets -.-> DLQuickAdd
+    AndroidWidgets -.-> DLFocus
+    iOSLiveActivity -.-> DLFocus
+    Shortcuts -.-> DLQuickAdd
+    Shortcuts -.-> DLHabit
+    Shortcuts -.-> DLFocus
+
+    %% Styling
+    classDef auth fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
+    classDef tab fill:#dbeafe,stroke:#3b82f6,stroke-width:2px
+    classDef modal fill:#fce7f3,stroke:#ec4899
+    classDef deeplink fill:#d1fae5,stroke:#10b981
+    classDef platform fill:#e0e7ff,stroke:#6366f1
+
+    class Welcome,Login,Register,ForgotPassword,VerifyEmail,ResetPassword,Onboarding auth
+    class HomeTab,TasksTab,HabitsTab,PlannerTab,InsightsTab tab
+    class QuickAdd,TaskDetail,HabitDetail,PlannerBlock,FocusMode,Settings modal
+    class DLTask,DLHabit,DLDate,DLQuickAdd,DLFocus,DLWidget deeplink
+    class iOSWidgets,AndroidWidgets,iOSLiveActivity,Shortcuts platform

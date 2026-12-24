@@ -1,0 +1,86 @@
+sequenceDiagram
+    autonumber
+    actor User
+    participant Client as "📱 Client App"
+    participant LocalDB as "💾 Local SQLite"
+    participant SyncEngine as "🔄 Sync Engine"
+    participant API as "☁️ REST API"
+    participant ServerDB as "🗄️ PostgreSQL"
+
+    Note over Client, ServerDB: APP STARTUP
+    Client->>LocalDB: Load cached data (tasks, habits, planner)
+    LocalDB-->>Client: Return local entities
+    Client->>User: Render UI instantly (offline-first)
+
+    Client->>SyncEngine: Trigger initial sync
+    SyncEngine->>API: GET /api/v1/sync?since=lastSyncTimestamp
+    API->>ServerDB: Query changes since timestamp
+    ServerDB-->>API: Return delta (created/updated/deleted)
+    API-->>SyncEngine: JSON patch + server timestamp
+    SyncEngine->>LocalDB: Apply changes (upsert/delete)
+    SyncEngine->>LocalDB: Update lastSyncTimestamp
+    SyncEngine-->>Client: Sync complete event
+
+    Note over Client, ServerDB: USER CREATES TASK (OFFLINE)
+    User->>Client: "Add task: Buy milk tomorrow #errands @store"
+    Client->>NLP: Parse natural language
+    NLP-->>Client: {title, dueDate, tags, context}
+    Client->>LocalDB: INSERT task (status=pending, syncStatus=dirty)
+    Client->>User: Optimistic UI update
+
+    Note over Client, ServerDB: BACKGROUND SYNC (Periodic / Push)
+    Client->>SyncEngine: Background fetch triggered
+    SyncEngine->>LocalDB: SELECT * FROM tasks WHERE syncStatus='dirty'
+    LocalDB-->>SyncEngine: Dirty entities
+    SyncEngine->>API: POST /api/v1/sync/push {changes: [...]}
+    API->>ServerDB: Transaction: apply changes with conflict resolution
+    alt Conflict Detected
+        API-->>SyncEngine: 409 Conflict {serverVersion, clientVersion}
+        SyncEngine->>ConflictResolver: Resolve(conflictStrategy)
+        ConflictResolver-->>SyncEngine: Merged entity
+        SyncEngine->>API: PUT /api/v1/sync/resolve {merged}
+    else Success
+        API->>ServerDB: Commit transaction
+        ServerDB-->>API: Updated entities + versions
+        API-->>SyncEngine: 200 OK {synced: [...], serverTimestamp}
+    end
+    SyncEngine->>LocalDB: UPDATE syncStatus='synced', version=serverVersion
+    SyncEngine->>LocalDB: UPDATE lastSyncTimestamp
+
+    Note over Client, ServerDB: PULL SYNC (Server → Client)
+    SyncEngine->>API: GET /api/v1/sync/pull?since=lastSyncTimestamp
+    API->>ServerDB: Query changes since timestamp
+    ServerDB-->>API: Delta changes
+    API-->>SyncEngine: {changes: [...], serverTimestamp}
+    SyncEngine->>LocalDB: Apply deltas (upsert by ID)
+    SyncEngine->>LocalDB: UPDATE lastSyncTimestamp
+    SyncEngine-->>Client: Sync complete, trigger UI refresh
+
+    Note over Client, ServerDB: CONFLICT RESOLUTION STRATEGIES
+    rect rgb(255, 245, 230)
+    note right of ConflictResolver
+        TASKS: Field-level merge
+        - title/notes: client wins (user intent)
+        - status: server wins (source of truth)
+        - dueDate: latest timestamp wins
+        - tags/contexts: union of both
+    end note
+    end rect
+
+    rect rgb(230, 245, 255)
+    note right of ConflictResolver
+        HABITS: Additive completions
+        - completions: UNION (never lose a check-off)
+        - habit metadata: latest timestamp wins
+        - streak: recalculated from completions
+    end note
+    end rect
+
+    rect rgb(240, 255, 240)
+    note right of ConflictResolver
+        PLANNER: Union + manual overlap resolve
+        - time blocks: union of both sets
+        - overlaps: flag for user resolution
+        - templates: latest timestamp wins
+    end note
+    end rect

@@ -1,0 +1,145 @@
+flowchart TB
+    subgraph Users["👥 Users"]
+        Mobile["📱 Mobile Apps\niOS (App Store)\nAndroid (Play Store)\nExpo Updates (OTA)"]
+        Web["🌐 Web App (Future)\nPWA\nExpo for Web"]
+    end
+
+    subgraph CDN["🌍 CDN & Edge"]
+        CloudFront["CloudFront / Cloudflare\n- Static assets (JS bundles, images)\n- Expo Updates manifests\n- WAF: Rate limiting, geo-blocking\n- Cache: 1yr immutable, 5min HTML"]
+        DNS["Route 53 / Cloudflare DNS\n- dayloom.app\n- api.dayloom.app\n- Health checks → failover"]
+    end
+
+    subgraph MobileInfra["📲 Mobile Infrastructure"]
+        ExpoUpdates["Expo Updates (EAS)\n- OTA JavaScript bundles\n- Release channels: preview, production\n- Rollback capability"]
+        PushSvc["Push Notifications\n- Expo Push Service\n- FCM (Android) + APNs (iOS)\n- Token management per device"]
+        AppStore["App Store Connect\n- TestFlight (beta)\n- Phased release\n- Review management"]
+        PlayStore["Google Play Console\n- Internal/Closed/Open testing\n- Staged rollout\n- Pre-launch reports"]
+    end
+
+    subgraph LoadBalancer["⚖️ Load Balancing"]
+        ALB["Application Load Balancer\n- TLS termination (ACM cert)\n- Health checks: /health\n- WAF integration\n- Access logs → S3"]
+    end
+
+    subgraph Compute["☁️ Compute (AWS / GCP / Azure)"]
+        subgraph K8s["Kubernetes (EKS/GKE/AKS)"]
+            Ingress["Ingress NGINX\n- Path routing\n- SSL passthrough option\n- Rate limiting annotations"]
+
+            subgraph BackendPods["Backend Pods (Spring Boot)"]
+                API_Pods["API Deployment\n- 3+ replicas (HPA: CPU>70%)\n- Resources: 1CPU/2GB\n- JVM: -Xms1g -Xmx1g\n- Readiness: /actuator/health\n- Liveness: /actuator/health/liveness"]
+                Worker_Pods["Worker Deployment\n- Async: email, sync, analytics\n- 2+ replicas\n- Queue: Redis Streams / RabbitMQ"]
+                Scheduler_Pods["Scheduler Deployment\n- 1 replica (leader election)\n- Cron: streak recalc, digests\n- Cleanup: expired tokens, old logs"]
+            end
+        end
+
+        subgraph Serverless["Serverless Options (Alternative)"]
+            CloudRun["Cloud Run / AWS Fargate\n- Scale to zero\n- Pay per request\n- Cold start ~2s"]
+        end
+    end
+
+    subgraph Data["🗄️ Data Layer"]
+        subgraph Primary["Primary Database"]
+            PG_Primary["PostgreSQL 16 (Primary)\n- RDS / Cloud SQL / Azure DB\n- Multi-AZ deployment\n- Instance: db.r6g.xlarge (4 vCPU, 32GB)\n- Storage: 500GB gp3, auto-scale\n- Backup: Daily + PITR (7 days)\n- Read Replica: 1+ for analytics"]
+            PG_Replica["Read Replica\n- Insights queries\n- Export jobs\n- Auto-failover promotion"]
+        end
+
+        subgraph Cache["Cache & Session"]
+            Redis_Cluster["Redis 7 (Cluster Mode)\n- ElastiCache / Memorystore\n- 3 shards, 1 replica each\n- TTL: Sessions 30d, Cache 5min\n- Pub/Sub: real-time events"]
+        end
+
+        subgraph Queue["Message Queue"]
+            Redis_Streams["Redis Streams\n- Email queue\n- Sync processing\n- Analytics events\n- Consumer groups: workers"]
+        end
+
+        subgraph Storage["Object Storage"]
+            S3["S3 / GCS / Blob Storage\n- Bucket: dayloom-assets\n- Avatars, attachments\n- CDN origin\n- Lifecycle: 90d → Glacier\n- CORS: app origins only"]
+        end
+    end
+
+    subgraph Observability["📊 Observability"]
+        Logs["Logs\n- CloudWatch / Datadog / Loki\n- Structured JSON\n- Levels: error, warn, info, debug\n- Retention: 30d (errors 1yr)"]
+        Metrics["Metrics\n- Prometheus + Grafana\n- JVM: Micrometer\n- Custom: sync latency, conflict rate\n- Alerts: PagerDuty / Opsgenie"]
+        Traces["Distributed Tracing\n- OpenTelemetry → Tempo / Jaeger\n- Trace: request → DB → external\n- Sampling: 10% + errors 100%"]
+        RUM["Real User Monitoring\n- Sentry / Datadog RUM\n- Mobile: crash-free rate\n- Web: Core Web Vitals\n- Session replay (opt-in)"]
+    end
+
+    subgraph CI_CD["🚀 CI/CD (GitHub Actions)"]
+        CI["Continuous Integration\n- On PR: lint, typecheck, test\n- Backend: ./gradlew check\n- Frontend: npm run lint && test\n- Docker build test\n- Coverage: Codecov"]
+        CD_Staging["CD Staging\n- On merge to main\n- Deploy to staging namespace\n- Integration tests\n- E2E: Detox (mobile)\n- Performance: k6"]
+        CD_Prod["CD Production\n- Manual approval\n- Blue/Green deploy\n- Canary: 10% → 50% → 100%\n- Rollback: 1-click\n- Post-deploy smoke tests"]
+        Mobile_Build["Mobile Builds (EAS Build)\n- Trigger: tag release/*\n- iOS: Xcode Cloud / EAS\n- Android: Gradle + EAS\n- Submit to stores (auto)\n- OTA: expo publish"]
+    end
+
+    subgraph Security["🔒 Security"]
+        WAF["WAF Rules\n- OWASP Top 10\n- Rate limit: 100/min/IP\n- Geo-block: high-risk\n- Bot detection"]
+        Secrets["Secrets Management\n- AWS Secrets Manager / Vault\n- DB passwords, API keys\n- Rotation: 90 days\n- Injection: CSI driver"]
+        Scan["Vulnerability Scanning\n- Trivy (container)\n- Dependabot (deps)\n- SAST: CodeQL\n- SBOM: Syft"]
+        Compliance["Compliance\n- GDPR: Data export/delete\n- SOC 2: Audit logs\n- Encryption: TLS 1.3, AES-256\n- Pen test: Annual"]
+    end
+
+    %% Connections
+    Users --> CDN
+    CDN --> ALB
+    Mobile --> ExpoUpdates
+    Mobile --> PushSvc
+    Mobile --> AppStore
+    Mobile --> PlayStore
+
+    ALB --> Ingress
+    Ingress --> API_Pods
+    Ingress --> Worker_Pods
+
+    API_Pods --> PG_Primary
+    API_Pods --> Redis_Cluster
+    API_Pods --> Redis_Streams
+    API_Pods --> S3
+    Worker_Pods --> PG_Primary
+    Worker_Pods --> Redis_Streams
+    Worker_Pods --> S3
+    Scheduler_Pods --> PG_Primary
+    Scheduler_Pods --> Redis_Streams
+
+    PG_Primary --> PG_Replica
+    PG_Primary --> Logs
+
+    API_Pods --> Logs
+    API_Pods --> Metrics
+    API_Pods --> Traces
+    Mobile --> RUM
+
+    CI --> CD_Staging
+    CD_Staging --> CD_Prod
+    Mobile_Build --> AppStore
+    Mobile_Build --> PlayStore
+    Mobile_Build --> ExpoUpdates
+
+    ALB --> WAF
+    API_Pods --> Secrets
+    CI --> Scan
+    Data --> Compliance
+
+    %% Styling
+    classDef user fill:#fff7ed,stroke:#ea580c,stroke-width:2px
+    classDef cdn fill:#fef3c7,stroke:#f59e0b
+    classDef mobile fill:#fce7f3,stroke:#ec4899
+    classDef lb fill:#dbeafe,stroke:#3b82f6
+    classDef k8s fill:#d1fae5,stroke:#10b981
+    classDef pod fill:#a7f3d0,stroke:#059669
+    classDef data fill:#f3f4f6,stroke:#6b7280
+    classDef db fill:#e5e7eb,stroke:#4b5563
+    classDef obs fill:#fdf4ff,stroke:#a855f7
+    classDef cicd fill:#e0e7ff,stroke:#6366f1
+    classDef sec fill:#fee2e2,stroke:#ef4444
+
+    class Mobile,Web user
+    class CloudFront,DNS cdn
+    class ExpoUpdates,PushSvc,AppStore,PlayStore mobile
+    class ALB lb
+    class Ingress k8s
+    class API_Pods,Worker_Pods,Scheduler_Pods pod
+    class CloudRun serverless
+    class PG_Primary,PG_Replica db
+    class Redis_Cluster,Redis_Streams data
+    class S3 data
+    class Logs,Metrics,Traces,RUM obs
+    class CI,CD_Staging,CD_Prod,Mobile_Build cicd
+    class WAF,Secrets,Scan,Compliance sec

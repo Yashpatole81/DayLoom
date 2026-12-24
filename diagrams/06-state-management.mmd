@@ -1,0 +1,95 @@
+flowchart TB
+    subgraph App["📱 DayLoom App State Architecture"]
+        direction TB
+
+        subgraph Providers["🏗️ React Context Providers (Root Layout)"]
+            AuthProvider["AuthProvider\n- user: User | null\n- tokens: {access, refresh}\n- login(), logout(), refresh()\n- Persisted: SecureStore"]
+            ThemeProvider["ThemeProvider\n- theme: 'light'|'dark'|'system'\n- resolvedTheme: 'light'|'dark'\n- accentColor: string\n- toggleTheme(), setAccent()\n- Persisted: AsyncStorage"]
+            SyncProvider["SyncProvider\n- status: 'idle'|'syncing'|'conflict'|'offline'\n- lastSync: timestamp\n- pendingCount: number\n- triggerSync(), resolveConflict()\n- Listens: NetInfo, BackgroundFetch"]
+        end
+
+        subgraph Query["📊 TanStack Query (Server State)"]
+            direction TB
+            TaskQueries["Task Queries\n- useTasks(filters)\n- useTask(id)\n- useOverdueTasks()\n- useUpcomingTasks()\n- Invalidation: onTaskMutate"]
+            HabitQueries["Habit Queries\n- useHabits()\n- useHabit(id)\n- useCompletions(habitId, range)\n- useStreak(habitId)\n- useHeatmapData(year)\n- Invalidation: onHabitMutate"]
+            PlannerQueries["Planner Queries\n- usePlannerDay(date)\n- usePlannerRange(start, end)\n- usePlannerSettings()\n- useTemplates()\n- Invalidation: onPlannerMutate"]
+            InsightQueries["Insight Queries\n- useOverview()\n- useHabitInsights()\n- useTaskInsights()\n- useFocusInsights()\n- StaleTime: 5min\n- CacheTime: 30min"]
+            FocusQueries["Focus Queries\n- useFocusHistory()\n- useFocusStats()\n- useActiveSession()"]
+            SyncQueries["Sync Queries\n- useSyncStatus()\n- usePendingChanges()"]
+        end
+
+        subgraph Mutations["✏️ TanStack Mutations (Write Operations)"]
+            direction TB
+            TaskMutations["Task Mutations\n- createTask()\n- updateTask()\n- deleteTask()\n- completeTask()\n- bulkUpdateTasks()\n- OnSuccess: invalidate TaskQueries"]
+            HabitMutations["Habit Mutations\n- createHabit()\n- updateHabit()\n- deleteHabit()\n- completeHabit()\n- uncompleteHabit()\n- OnSuccess: invalidate HabitQueries"]
+            PlannerMutations["Planner Mutations\n- upsertTimeBlock()\n- bulkUpsertBlocks()\n- updateSettings()\n- OnSuccess: invalidate PlannerQueries"]
+            FocusMutations["Focus Mutations\n- startSession()\n- pauseSession()\n- completeSession()\n- OnSuccess: invalidate FocusQueries"]
+            AuthMutations["Auth Mutations\n- login()\n- register()\n- refreshToken()\n- logout()\n- resetPassword()\n- OnSuccess: update AuthProvider"]
+            SyncMutations["Sync Mutations\n- pushChanges()\n- pullChanges()\n- resolveConflict()\n- OnSuccess: invalidate SyncQueries"]
+        end
+
+        subgraph Local["💾 Local State (Zustand / useState)"]
+            direction TB
+            UIState["UI State Store (Zustand)\n- modals: {quickAdd, taskDetail, habitDetail, settings}\n- sheets: {datePicker, contextPicker, tagPicker}\n- navigation: {currentTab, plannerDate}\n- focusMode: {active, sessionId, timerRef}"]
+            FormState["Form State (React Hook Form)\n- TaskForm: title, notes, dueDate, priority, tags, contexts, subtasks\n- HabitForm: title, frequency, reminder, targetCount, color\n- PlannerForm: blocks[], settings\n- Validation: Zod schemas"]
+            Optimistic["Optimistic Updates Store\n- pendingTasks: Map<id, Task>\n- pendingHabits: Map<id, Habit>\n- pendingBlocks: Map<id, TimeBlock>\n- Applied instantly, rolled back on error"]
+            NLPState["Quick Add NLP State\n- input: string\n- parsed: ParsedTask | null\n- suggestions: ParsedTask[]\n- history: string[]\n- Debounced: 300ms"]
+        end
+
+        subgraph Persistence["💾 Persistence Layer"]
+            direction TB
+            SQLite["expo-sqlite (SQLite + Drizzle ORM)\n- tasks, habits, completions, time_blocks\n- Schema migrations: drizzle-kit\n- Cloud sync: Future feature (version + isDeleted)"]
+            SecureStore["Expo SecureStore\n- accessToken, refreshToken\n- biometricEnabled\n- Encrypted at rest"]
+            AsyncStorage["@react-native-async-storage\n- theme, accentColor\n- onboardingComplete\n- preferences, plannerSettings\n- Last sync timestamp"]
+            MMKV["react-native-mmkv (Optional)\n- High-perf key-value\n- For: NLP history, recent searches\n- Animation values cache"]
+        end
+    end
+
+    %% Data Flow
+    AuthProvider --> TaskQueries
+    AuthProvider --> HabitQueries
+    AuthProvider --> PlannerQueries
+    AuthProvider --> InsightQueries
+    AuthProvider --> FocusQueries
+
+    ThemeProvider -.-> UIState
+    SyncProvider --> SyncQueries
+    SyncProvider --> SyncMutations
+
+    TaskQueries --> TaskMutations
+    HabitQueries --> HabitMutations
+    PlannerQueries --> PlannerMutations
+    FocusQueries --> FocusMutations
+
+    TaskMutations --> Optimistic
+    HabitMutations --> Optimistic
+    PlannerMutations --> Optimistic
+    FocusMutations --> Optimistic
+
+    Optimistic --> SQLite
+    TaskMutations --> SQLite
+    HabitMutations --> SQLite
+    PlannerMutations --> SQLite
+
+    AuthMutations --> SecureStore
+    AuthProvider --> SecureStore
+
+    ThemeProvider --> AsyncStorage
+    UIState --> AsyncStorage
+    NLPState --> AsyncStorage
+
+    SyncProvider --> SQLite
+    SyncMutations --> SQLite
+
+    %% Styling
+    classDef provider fill:#fef3c7,stroke:#f59e0b,stroke-width:2px
+    classDef query fill:#dbeafe,stroke:#3b82f6
+    classDef mutation fill:#fce7f3,stroke:#ec4899
+    classDef local fill:#d1fae5,stroke:#10b981
+    classDef persist fill:#e0e7ff,stroke:#6366f1
+
+    class AuthProvider,ThemeProvider,SyncProvider provider
+    class TaskQueries,HabitQueries,PlannerQueries,InsightQueries,FocusQueries,SyncQueries query
+    class TaskMutations,HabitMutations,PlannerMutations,FocusMutations,AuthMutations,SyncMutations mutation
+    class UIState,FormState,Optimistic,NLPState local
+    class SQLite,SecureStore,AsyncStorage,MMKV persist

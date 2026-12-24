@@ -1,0 +1,186 @@
+<svg viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="812" fill="#FFFCF6"/>
+
+  <!-- Status Bar -->
+  <rect width="375" height="48" fill="#FFFCF6"/>
+  <text x="20" y="32" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">9:41</text>
+  <text x="320" y="32" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">🔋 87%</text>
+
+  <!-- Top Safe Area -->
+  <rect x="0" y="48" width="375" height="44" fill="#FFFCF6"/>
+
+  <!-- Navigation Bar -->
+  <g transform="translate(0, 92)">
+    <rect width="375" height="56" fill="#FFFCF6" stroke="#E0DBD1" stroke-width="0.5"/>
+    <g transform="translate(16, 18)">
+      <circle r="20" fill="#F5F0E6"/>
+      <text x="0" y="6" font-family="DM Sans" font-size="18" text-anchor="middle">💧</text>
+    </g>
+    <g transform="translate(60, 8)">
+      <text x="0" y="28" font-family="DM Sans" font-size="22" font-weight="700" fill="#252525">Drink Water</text>
+      <text x="0" y="46" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Health • Daily • 8 glasses</text>
+    </g>
+    <g transform="translate(295, 18)">
+      <circle r="20" fill="#F5F0E6"/>
+      <text x="0" y="4" font-family="DM Sans" font-size="16" font-weight="600" fill="#89857E" text-anchor="middle">⋮</text>
+    </g>
+  </g>
+
+  <!-- Streak Header Card -->
+  <g transform="translate(24, 160)">
+    <rect width="327" height="120" rx="20" fill="#EBF4E8" filter="drop-shadow(0 4px 16px rgba(184,209,176,0.2))"/>
+    <text x="24" y="32" font-family="DM Sans" font-size="13" font-weight="500" fill="#4A7C3D" letter-spacing="0.5px">CURRENT STREAK</text>
+    <text x="24" y="80" font-family="DM Sans" font-size="56" font-weight="700" fill="#252525" letter-spacing="-2px">🔥 12</text>
+    <text x="24" y="104" font-family="DM Sans" font-size="13" font-weight="400" fill="#6B9E5E">days • Best: 28 days • Started Nov 15</text>
+
+    <!-- Mini calendar -->
+    <g transform="translate(200, 10)">
+      <text x="127" y="18" font-family="DM Sans" font-size="11" font-weight="500" fill="#4A7C3D" text-anchor="end">Last 28 days</text>
+      <g transform="translate(0, 24)">
+        <g>
+          <rect width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="19" width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="38" width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="57" width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="76" width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="95" width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="114" width="16" height="16" rx="3" fill="#B8D1B0" stroke="#252525" stroke-width="1.5" stroke-dasharray="3 2"/>
+        </g>
+        <g transform="translate(0, 19)">
+          <rect width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="19" width="16" height="16" rx="3" fill="#8FC97A"/>
+          <rect x="38" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="57" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="76" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="95" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="114" width="16" height="16" rx="3" fill="#E0DBD1"/>
+        </g>
+        <g transform="translate(0, 38)">
+          <rect width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="19" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="38" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="57" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="76" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="95" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="114" width="16" height="16" rx="3" fill="#E0DBD1"/>
+        </g>
+        <g transform="translate(0, 57)">
+          <rect width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="19" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="38" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="57" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="76" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="95" width="16" height="16" rx="3" fill="#E0DBD1"/>
+          <rect x="114" width="16" height="16" rx="3" fill="#E0DBD1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Progress Ring Section -->
+  <g transform="translate(24, 300)">
+    <rect width="327" height="160" rx="20" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1" filter="drop-shadow(0 2px 8px rgba(37,37,37,0.04))"/>
+
+    <g transform="translate(70, 20)">
+      <circle cx="90" cy="90" r="80" fill="none" stroke="#E0DBD1" stroke-width="10"/>
+      <circle cx="90" cy="90" r="80" fill="none" stroke="#B8D1B0" stroke-width="10" stroke-dasharray="502.6" stroke-dashoffset="125.6" stroke-linecap="round" transform="rotate(-90 90 90)"/>
+      <text x="90" y="88" font-family="DM Sans" font-size="36" font-weight="700" fill="#252525" text-anchor="middle">75%</text>
+      <text x="90" y="116" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="middle">6 of 8 glasses</text>
+    </g>
+
+    <g transform="translate(210, 30)">
+      <text x="0" y="22" font-family="DM Sans" font-size="24" font-weight="700" fill="#252525" text-anchor="end">6</text>
+      <text x="0" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E" text-anchor="end">Completed</text>
+      <text x="0" y="72" font-family="DM Sans" font-size="24" font-weight="700" fill="#252525" text-anchor="end">2</text>
+      <text x="0" y="90" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E" text-anchor="end">Remaining</text>
+      <text x="0" y="122" font-family="DM Sans" font-size="24" font-weight="700" fill="#4A7C3D" text-anchor="end">🔥 12</text>
+      <text x="0" y="140" font-family="DM Sans" font-size="12" font-weight="400" fill="#6B9E5E" text-anchor="end">Streak</text>
+    </g>
+  </g>
+
+  <!-- Today's Log Section -->
+  <g transform="translate(24, 480)">
+    <text x="0" y="24" font-family="DM Sans" font-size="18" font-weight="700" fill="#252525">Today's Log</text>
+
+    <g transform="translate(0, 40)">
+      <g>
+        <circle cx="30" cy="16" r="14" fill="#EBF4E8"/>
+        <text x="30" y="21" font-family="DM Sans" font-size="14" font-weight="600" fill="#4A7C3D" text-anchor="middle">✓</text>
+        <line x1="30" y1="30" x2="30" y2="60" stroke="#E0DBD1" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="60" y="20" font-family="DM Sans" font-size="15" font-weight="500" fill="#252525">7:00 AM</text>
+        <text x="60" y="40" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">1 glass • 250ml</text>
+      </g>
+
+      <g transform="translate(0, 70)">
+        <circle cx="30" cy="16" r="14" fill="#EBF4E8"/>
+        <text x="30" y="21" font-family="DM Sans" font-size="14" font-weight="600" fill="#4A7C3D" text-anchor="middle">✓</text>
+        <line x1="30" y1="30" x2="30" y2="60" stroke="#E0DBD1" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="60" y="20" font-family="DM Sans" font-size="15" font-weight="500" fill="#252525">9:30 AM</text>
+        <text x="60" y="40" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">1 glass • 250ml</text>
+      </g>
+
+      <g transform="translate(0, 140)">
+        <circle cx="30" cy="16" r="14" fill="#EBF4E8"/>
+        <text x="30" y="21" font-family="DM Sans" font-size="14" font-weight="600" fill="#4A7C3D" text-anchor="middle">✓</text>
+        <line x1="30" y1="30" x2="30" y2="60" stroke="#E0DBD1" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="60" y="20" font-family="DM Sans" font-size="15" font-weight="500" fill="#252525">12:00 PM</text>
+        <text x="60" y="40" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">2 glasses • 500ml</text>
+      </g>
+
+      <g transform="translate(0, 210)">
+        <circle cx="30" cy="16" r="14" fill="#EBF4E8"/>
+        <text x="30" y="21" font-family="DM Sans" font-size="14" font-weight="600" fill="#4A7C3D" text-anchor="middle">✓</text>
+        <line x1="30" y1="30" x2="30" y2="60" stroke="#E0DBD1" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="60" y="20" font-family="DM Sans" font-size="15" font-weight="500" fill="#252525">3:00 PM</text>
+        <text x="60" y="40" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">1 glass • 250ml</text>
+      </g>
+
+      <g transform="translate(0, 280)">
+        <circle cx="30" cy="16" r="14" fill="#FDF6E3"/>
+        <text x="30" y="21" font-family="DM Sans" font-size="14" font-weight="600" fill="#8B7D4A" text-anchor="middle">⏳</text>
+        <line x1="30" y1="30" x2="30" y2="60" stroke="#E0DBD1" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="60" y="20" font-family="DM Sans" font-size="15" font-weight="500" fill="#F2D58A">6:00 PM</text>
+        <text x="60" y="40" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Pending • 1 glass</text>
+      </g>
+
+      <g transform="translate(0, 350)">
+        <circle cx="30" cy="16" r="14" fill="#F0EDE5"/>
+        <text x="30" y="21" font-family="DM Sans" font-size="14" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+        <text x="60" y="20" font-family="DM Sans" font-size="15" font-weight="400" fill="#89857E">9:00 PM</text>
+        <text x="60" y="40" font-family="DM Sans" font-size="13" font-weight="400" fill="#A8A59D">Pending • 1 glass</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Settings Cards -->
+  <g transform="translate(24, 880)">
+    <rect width="327" height="56" rx="14" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+    <text x="24" y="36" font-family="DM Sans" font-size="16" font-weight="500" fill="#252525">🔔 Reminders</text>
+    <text x="280" y="36" font-family="DM Sans" font-size="14" font-weight="400" fill="#89857E" text-anchor="end">7:00, 12:00, 18:00, 21:00</text>
+    <text x="320" y="36" font-family="DM Sans" font-size="16" font-weight="400" fill="#A8A59D" text-anchor="end">›</text>
+
+    <g transform="translate(0, 66)">
+      <rect width="327" height="56" rx="14" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+      <text x="24" y="36" font-family="DM Sans" font-size="16" font-weight="500" fill="#252525">🎯 Daily Target</text>
+      <text x="280" y="36" font-family="DM Sans" font-size="14" font-weight="600" fill="#252525" text-anchor="end">8 glasses</text>
+      <text x="320" y="36" font-family="DM Sans" font-size="16" font-weight="400" fill="#A8A59D" text-anchor="end">›</text>
+    </g>
+
+    <g transform="translate(0, 132)">
+      <rect width="327" height="56" rx="14" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1"/>
+      <text x="24" y="36" font-family="DM Sans" font-size="16" font-weight="500" fill="#252525">📏 Unit</text>
+      <text x="280" y="36" font-family="DM Sans" font-size="14" font-weight="600" fill="#252525" text-anchor="end">Glasses (250ml)</text>
+      <text x="320" y="36" font-family="DM Sans" font-size="16" font-weight="400" fill="#A8A59D" text-anchor="end">›</text>
+    </g>
+  </g>
+
+  <!-- Bottom Action Bar -->
+  <g transform="translate(24, 720)">
+    <rect width="327" height="56" rx="16" fill="#B8D1B0" filter="drop-shadow(0 4px 12px rgba(184,209,176,0.3))"/>
+    <text x="163.5" y="36" font-family="DM Sans" font-size="17" font-weight="600" fill="#252525" text-anchor="middle">+ Add Glass (1/8)</text>
+  </g>
+
+  <!-- Home Indicator -->
+  <rect x="157.5" y="795" width="60" height="5" rx="2.5" fill="#D0CBC1"/>
+</svg>

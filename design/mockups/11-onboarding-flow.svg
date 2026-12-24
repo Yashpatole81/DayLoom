@@ -1,0 +1,81 @@
+<svg viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="812" fill="#FFFCF6"/>
+
+  <!-- Status Bar -->
+  <rect width="375" height="48" fill="#FFFCF6"/>
+  <text x="20" y="32" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">9:41</text>
+  <text x="320" y="32" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">🔋 87%</text>
+
+  <!-- Page View Dots -->
+  <g transform="translate(157.5, 120)">
+    <circle cx="0" cy="0" r="5" fill="#252525"/>
+    <circle cx="20" cy="0" r="5" fill="#E0DBD1"/>
+    <circle cx="40" cy="0" r="5" fill="#E0DBD1"/>
+    <circle cx="60" cy="0" r="5" fill="#E0DBD1"/>
+  </g>
+
+  <!-- Skip Button -->
+  <text x="330" y="130" font-family="DM Sans" font-size="15" font-weight="500" fill="#89857E" text-anchor="end">Skip</text>
+
+  <!-- Onboarding Page 1: Welcome -->
+  <g transform="translate(0, 160)">
+    <!-- Illustration -->
+    <g transform="translate(90, 20)">
+      <!-- Playful illustration: notebook with wings -->
+      <ellipse cx="97.5" cy="120" rx="80" ry="60" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="2"/>
+      <rect x="37.5" y="80" width="120" height="80" rx="8" fill="#FFFFFF" stroke="#E0DBD1" stroke-width="1.5"/>
+      <line x1="57.5" y1="95" x2="137.5" y2="95" stroke="#E0DBD1" stroke-width="1"/>
+      <line x1="57.5" y1="115" x2="137.5" y2="115" stroke="#E0DBD1" stroke-width="1"/>
+      <line x1="57.5" y1="135" x2="137.5" y2="135" stroke="#E0DBD1" stroke-width="1"/>
+      <!-- Wings -->
+      <path d="M 17.5 100 Q 0 80 17.5 60 Q 35 80 17.5 100" fill="#B8D1B0" opacity="0.6"/>
+      <path d="M 177.5 100 Q 195 80 177.5 60 Q 160 80 177.5 100" fill="#B8D1B0" opacity="0.6"/>
+      <!-- Stars -->
+      <text x="50" y="40" font-family="DM Sans" font-size="20">✨</text>
+      <text x="145" y="50" font-family="DM Sans" font-size="16">✨</text>
+      <text x="30" y="150" font-family="DM Sans" font-size="16">✨</text>
+      <text x="165" y="140" font-family="DM Sans" font-size="18">✨</text>
+    </g>
+
+    <text x="187.5" y="280" font-family="DM Sans" font-size="32" font-weight="700" fill="#252525" text-anchor="middle" letter-spacing="-1px">Welcome to<br/>DayLoom</text>
+    <text x="187.5" y="360" font-family="DM Sans" font-size="17" font-weight="400" fill="#89857E" text-anchor="middle">Your personal loom for weaving<br/>tasks, habits & focus into daily flow</text>
+
+    <!-- Feature Highlights -->
+    <g transform="translate(40, 400)">
+      <g transform="translate(0, 0)">
+        <circle cx="30" cy="30" r="30" fill="#EBF4E8"/>
+        <text x="30" y="37" font-family="DM Sans" font-size="24" text-anchor="middle">✓</text>
+        <text x="85" y="22" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">Tasks & Lists</text>
+        <text x="85" y="42" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Organize with projects & tags</text>
+      </g>
+      <g transform="translate(0, 70)">
+        <circle cx="30" cy="30" r="30" fill="#FFF4E4"/>
+        <text x="30" y="37" font-family="DM Sans" font-size="24" text-anchor="middle">🔁</text>
+        <text x="85" y="22" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">Habits & Streaks</text>
+        <text x="85" y="42" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Build routines that stick</text>
+      </g>
+      <g transform="translate(0, 140)">
+        <circle cx="30" cy="30" r="30" fill="#EBF0F8"/>
+        <text x="30" y="37" font-family="DM Sans" font-size="24" text-anchor="middle">🎯</text>
+        <text x="85" y="22" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">Focus Sessions</text>
+        <text x="85" y="42" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Deep work with ambient sounds</text>
+      </g>
+      <g transform="translate(0, 210)">
+        <circle cx="30" cy="30" r="30" fill="#F3EBF8"/>
+        <text x="30" y="37" font-family="DM Sans" font-size="24" text-anchor="middle">📊</text>
+        <text x="85" y="22" font-family="DM Sans" font-size="16" font-weight="600" fill="#252525">Insights</text>
+        <text x="85" y="42" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">See your progress unfold</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Continue Button -->
+  <g transform="translate(24, 720)">
+    <rect width="327" height="56" rx="16" fill="#252525"/>
+    <text x="163.5" y="36" font-family="DM Sans" font-size="17" font-weight="600" fill="#FFFCF6" text-anchor="middle">Get Started</text>
+  </g>
+
+  <!-- Home Indicator -->
+  <rect x="157.5" y="800" width="60" height="5" rx="2.5" fill="#D0CBC1"/>
+</svg>

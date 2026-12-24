@@ -1,0 +1,60 @@
+flowchart TB
+    subgraph Client["📱 Client (Expo + React Native)"]
+        UI["UI Layer\nReact Native + Expo Router\nNativeWind + Reanimated"]
+        State["State Management\nZustand / React Context\nReact Query (TanStack Query)"]
+        LocalDB["Local Persistence\nexpo-sqlite (SQLite)\nDrizzle ORM + Zod"]
+        Sync["Cloud Sync\nFuture Feature\n(sync-ready columns)"]
+        NLP["Quick Add NLP\nClient-side regex\n→ Server refinement"]
+    end
+
+    subgraph Network["🌐 Network Layer"]
+        API["REST API\nNode.js + Hono\nZod Validation"]
+        Auth["Auth Service\nJWT + Refresh Tokens\nBCrypt"]
+        Realtime["WebSocket (Optional)\nReal-time collaboration\nFuture: Live Activities"]
+    end
+
+    subgraph Server["☁️ Backend Module (src/server — Node.js + Hono)"]
+        Controllers["Routes\nTask, Habit, Planner,\nInsights, Health"]
+        Services["Domain Services\nTaskService, HabitEngine\nPlannerService, StreakCalc"]
+        Repositories["Data Access\nDrizzle ORM\nSQLite"]
+    end
+
+    subgraph Data["🗄️ Data Layer"]
+        PG[(SQLite Database\nLocal-First Primary\nFuture Cloud Sync)]
+        Redis[(Redis 7\nSession Cache\nRate Limiting\nPub/Sub)]
+        Blob["Object Storage\nS3-compatible\nAvatars, Attachments"]
+    end
+
+    subgraph External["🔗 External Services"]
+        Push["Push Notifications\nExpo Push / FCM / APNs"]
+        Email["Email Service\nSendGrid / Resend\nVerification, Receipts"]
+        Billing["Subscriptions\nRevenueCat / Stripe\nPremium Gating"]
+        Analytics["Analytics\nPostHog / Amplitude\nPrivacy-first"]
+    end
+
+    UI --> State
+    State --> LocalDB
+    State --> Sync
+    State --> NLP
+    UI --> API
+
+    Sync --> API
+    NLP --> API
+
+    API --> Auth
+    API --> Controllers
+    Controllers --> Services
+    Services --> Repositories
+    Repositories --> PG
+    Services --> Redis
+    Services --> Blob
+
+    Auth --> Redis
+    Controllers --> Push
+    Controllers --> Email
+    Services --> Billing
+    Services --> Analytics
+
+    Realtime -.-> API
+    Push -.-> Client
+    Email -.-> Client

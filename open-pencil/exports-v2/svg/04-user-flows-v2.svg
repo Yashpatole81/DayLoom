@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <clipPath id="clip0">
+      <path d="M26 0L1196 0A26 26 0 0 1 1222 26L1222 251A26 26 0 0 1 1196 277L26 277A26 26 0 0 1 0 251L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <clipPath id="clip1">
+      <path d="M20 0L190 0A20 20 0 0 1 210 20L210 68A20 20 0 0 1 190 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="M20 0L220 0A20 20 0 0 1 240 20L240 68A20 20 0 0 1 220 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip3">
+      <path d="M20 0L220 0A20 20 0 0 1 240 20L240 68A20 20 0 0 1 220 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip4">
+      <path d="M20 0L220 0A20 20 0 0 1 240 20L240 68A20 20 0 0 1 220 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip5">
+      <path d="M20 0L190 0A20 20 0 0 1 210 20L210 68A20 20 0 0 1 190 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip6">
+      <path d="M20 0L200 0A20 20 0 0 1 220 20L220 68A20 20 0 0 1 200 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip7">
+      <path d="M20 0L180 0A20 20 0 0 1 200 20L200 68A20 20 0 0 1 180 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip8">
+      <path d="M20 0L180 0A20 20 0 0 1 200 20L200 68A20 20 0 0 1 180 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip9">
+      <path d="M20 0L180 0A20 20 0 0 1 200 20L200 68A20 20 0 0 1 180 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip10">
+      <path d="M26 0L630 0A26 26 0 0 1 656 26L656 169A26 26 0 0 1 630 195L26 195A26 26 0 0 1 0 169L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+    <clipPath id="clip11">
+      <path d="M26 0L630 0A26 26 0 0 1 656 26L656 195A26 26 0 0 1 630 221L26 221A26 26 0 0 1 0 195L0 26A26 26 0 0 1 26 0Z"/>
+    </clipPath>
+  </defs>
+  <g>
+    <rect width="1440" height="900" fill="#F7F6F0"/>
+    <g transform="translate(48, 48)">
+      <g>
+        <text x="0" y="13" font-family="Roboto Mono" font-size="13" font-weight="700" fill="#1D3FA6">INFORMATION ARCHITECTURE &amp; UX SYNC RULES</text>
+      </g>
+      <g transform="translate(0, 25)">
+        <text x="0" y="42" font-family="Caveat" font-size="42" font-weight="700" fill="#171714">Three calm tabs, one floating +, zero clutter</text>
+      </g>
+    </g>
+    <g transform="translate(48, 166)">
+      <rect width="1222" height="277" rx="26" ry="26" fill="#FFFFFF"/>
+      <path d="M26 0L1196 0A26 26 0 0 1 1222 26L1222 251A26 26 0 0 1 1196 277L26 277A26 26 0 0 1 0 251L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip0)"/>
+      <g transform="translate(24, 24)">
+        <text x="0" y="15" font-family="DM Sans" font-size="15" font-weight="700" fill="#171714">Primary Navigation Flow</text>
+      </g>
+      <g transform="translate(24, 61)">
+        <g>
+          <rect width="210" height="88" rx="20" ry="20" fill="#E2E9FC"/>
+          <path d="M20 0L190 0A20 20 0 0 1 210 20L210 68A20 20 0 0 1 190 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip1)"/>
+          <g transform="translate(46, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M01 Onboarding</text>
+          </g>
+          <g transform="translate(42, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Cobalt hero · Buddy</text>
+          </g>
+        </g>
+        <g transform="translate(226, 32)">
+          <path d="M9 6L15 12L9 18" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(266, 0)">
+          <rect width="240" height="88" rx="20" ry="20" fill="#ECFBC0"/>
+          <path d="M20 0L220 0A20 20 0 0 1 240 20L240 68A20 20 0 0 1 220 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip2)"/>
+          <g transform="translate(82, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M02 TODAY</text>
+          </g>
+          <g transform="translate(30.5, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Greeting · Progress · Cards</text>
+          </g>
+        </g>
+        <g transform="translate(522, 32)">
+          <path d="M9 6L15 12L9 18" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(562, 0)">
+          <rect width="240" height="88" rx="20" ry="20" fill="#E1E7FD"/>
+          <path d="M20 0L220 0A20 20 0 0 1 240 20L240 68A20 20 0 0 1 220 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip3)"/>
+          <g transform="translate(86, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M03 PLAN</text>
+          </g>
+          <g transform="translate(40.5, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Tasks / Calendar Planner</text>
+          </g>
+        </g>
+        <g transform="translate(818, 32)">
+          <path d="M9 6L15 12L9 18" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(858, 0)">
+          <rect width="240" height="88" rx="20" ry="20" fill="#FDE1F5"/>
+          <path d="M20 0L220 0A20 20 0 0 1 240 20L240 68A20 20 0 0 1 220 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip4)"/>
+          <g transform="translate(69.5, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M06 PROGRESS</text>
+          </g>
+          <g transform="translate(30.5, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Habits · Streaks · Insights</text>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(24, 165)">
+        <g>
+          <rect width="210" height="88" rx="20" ry="20" fill="#D9F473"/>
+          <path d="M20 0L190 0A20 20 0 0 1 210 20L210 68A20 20 0 0 1 190 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip5)"/>
+          <g transform="translate(46, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">Floating + FAB</text>
+          </g>
+          <g transform="translate(39, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Separate from 3 tabs</text>
+          </g>
+        </g>
+        <g transform="translate(226, 32)">
+          <path d="M9 6L15 12L9 18" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(266, 0)">
+          <rect width="220" height="88" rx="20" ry="20" fill="#EFEFE7"/>
+          <path d="M20 0L200 0A20 20 0 0 1 220 20L220 68A20 20 0 0 1 200 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip6)"/>
+          <g transform="translate(30, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M08 Quick Add Sheet</text>
+          </g>
+          <g transform="translate(37, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Drag-to-dismiss spring</text>
+          </g>
+        </g>
+        <g transform="translate(502, 32)">
+          <path d="M9 6L15 12L9 18" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(542, 0)">
+          <rect width="200" height="88" rx="20" ry="20" fill="#E1E7FD"/>
+          <path d="M20 0L180 0A20 20 0 0 1 200 20L200 68A20 20 0 0 1 180 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip7)"/>
+          <g transform="translate(37, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M09 Create Task</text>
+          </g>
+          <g transform="translate(40.5, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Syncs Today + Plan</text>
+          </g>
+        </g>
+        <g transform="translate(758, 0)">
+          <rect width="200" height="88" rx="20" ry="20" fill="#ECFBC0"/>
+          <path d="M20 0L180 0A20 20 0 0 1 200 20L200 68A20 20 0 0 1 180 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip8)"/>
+          <g transform="translate(32.5, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M10 Create Habit</text>
+          </g>
+          <g transform="translate(27, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Syncs Today + Progress</text>
+          </g>
+        </g>
+        <g transform="translate(974, 0)">
+          <rect width="200" height="88" rx="20" ry="20" fill="#FDE1F5"/>
+          <path d="M20 0L180 0A20 20 0 0 1 200 20L200 68A20 20 0 0 1 180 88L20 88A20 20 0 0 1 0 68L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip9)"/>
+          <g transform="translate(32.5, 24)">
+            <text x="0" y="14" font-family="DM Sans" font-size="14" font-weight="700" fill="#171714">M11 Create Event</text>
+          </g>
+          <g transform="translate(30.5, 48)">
+            <text x="0" y="11" font-family="DM Sans" font-size="11" fill="#5F5E55">Syncs Today + Planner</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(48, 477)">
+      <g>
+        <rect width="656" height="195" rx="26" ry="26" fill="#ECFBC0"/>
+        <path d="M26 0L630 0A26 26 0 0 1 656 26L656 169A26 26 0 0 1 630 195L26 195A26 26 0 0 1 0 169L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip10)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Core UX State-Sync Rules</text>
+        </g>
+        <g transform="translate(24, 59)">
+          <text x="0" y="13.5" font-family="DM Sans" font-size="13.5" fill="#171714">1. Completing a task updates Today progress and Plan task list immediately.</text>
+        </g>
+        <g transform="translate(24, 90)">
+          <text x="0" y="13.5" font-family="DM Sans" font-size="13.5" fill="#171714">2. Completing a habit updates Today cards, streak badge, and Progress stats.</text>
+        </g>
+        <g transform="translate(24, 121)">
+          <text x="0" y="13.5" font-family="DM Sans" font-size="13.5" fill="#171714">3. Scheduled tasks and habits surface together inside the daily planner timeline.</text>
+        </g>
+        <g transform="translate(24, 152)">
+          <text x="0" y="13.5" font-family="DM Sans" font-size="13.5" fill="#171714">4. Quick Add (+) stays accessible everywhere without becoming a 4th/5th tab.</text>
+        </g>
+      </g>
+      <g transform="translate(680, 0)">
+        <rect width="656" height="221" rx="26" ry="26" fill="#FDE1F5"/>
+        <path d="M26 0L630 0A26 26 0 0 1 656 26L656 195A26 26 0 0 1 630 221L26 221A26 26 0 0 1 0 195L0 26A26 26 0 0 1 26 0Z" fill="none" stroke="#171714" stroke-width="4" clip-path="url(#clip11)"/>
+        <g transform="translate(24, 24)">
+          <text x="0" y="16" font-family="DM Sans" font-size="16" font-weight="700" fill="#171714">Animated Character Behavior (Reanimated UI Thread)</text>
+        </g>
+        <g transform="translate(24, 59)">
+          <g>
+            <path d="M19.44 24.48C19.44 10.8 52.56 10.8 52.56 24.48" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13.68 23.04L20.16 23.04L20.16 34.56L13.68 34.56L13.68 23.04Z" fill="#163185" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M51.84 23.04L58.32 23.04L58.32 34.56L51.84 34.56L51.84 23.04Z" fill="#163185" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17.28 33.12C12.96 38.16 10.8 42.48 9.36 46.08" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6.48 44.64C6.48 43.2 7.92 42.48 9.36 43.2C10.8 43.92 10.8 46.8 8.64 47.52C7.2 47.52 6.48 46.08 6.48 44.64Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M54.72 33.12C59.04 38.16 61.2 42.48 62.64 46.08" fill="none" stroke="#171714" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M61.2 44.64C61.2 43.2 62.64 42.48 64.08 43.2C65.52 43.92 65.52 46.8 63.36 47.52C61.92 47.52 61.2 46.08 61.2 44.64Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M26.64 52.56L25.2 65.52M45.36 52.56L46.8 65.52" fill="none" stroke="#171714" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M19.44 66.24L26.64 66.24M45.36 66.24L52.56 66.24" fill="none" stroke="#171714" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 20.16C18 17.28 20.16 15.84 23.04 15.84L48.96 15.84C51.84 15.84 54 17.28 54 20.16L54 48.96C54 51.84 51.84 53.28 48.96 53.28L23.04 53.28C20.16 53.28 18 51.84 18 48.96L18 20.16Z" fill="#D9F473" stroke="#171714" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M53.28 34.56C54.72 41.04 46.08 43.92 38.88 40.32" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M28.44 33.12C28.44 32.04 30.6 32.04 30.6 34.2C30.6 35.28 28.44 35.28 28.44 33.12Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M41.4 33.12C41.4 32.04 43.56 32.04 43.56 34.2C43.56 35.28 41.4 35.28 41.4 33.12Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M32.4 38.88C34.8 41.52 37.2 41.52 39.6 38.88" fill="none" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(90, 10)">
+            <path d="M36.4 8.32C49.92 8.32 60.32 17.68 60.32 29.12C60.32 40.56 49.92 48.88 36.4 48.88C22.88 48.88 12.48 40.56 12.48 29.12C12.48 17.68 22.88 8.32 36.4 8.32Z" fill="#ECFBC0" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24.96 24.96C27.73 27.73 30.51 27.73 33.28 24.96" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M39.52 24.96C42.29 27.73 45.07 27.73 47.84 24.96" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M33.8 31.2C35.53 32.93 37.27 32.93 39 31.2" fill="none" stroke="#171714" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5.2 7.28L11.44 7.28L5.2 14.56L11.44 14.56" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13.52 15.6L17.68 15.6L13.52 20.8L17.68 20.8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(186, 0)">
+            <path d="M11.2 16.8C14 16.8 15.6 20 13.2 22.4C10 24 8 20 11.2 16.8Z" fill="#D9F473" stroke="#D9F473" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M58.4 24.8C62.4 24.8 64.4 28.8 61.2 31.6C57.6 33.2 55.6 28 58.4 24.8Z" fill="#FDE1F5" stroke="#FDE1F5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9.6 36C12.4 36 14 38.8 11.6 41.2C8.8 42.4 6.8 38.8 9.6 36Z" fill="#1D3FA6" stroke="#1D3FA6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24.8 33.6L15.2 44.8M36.8 31.2L50.4 33.6" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M28.8 45.6L20.8 60L16.8 59.2M33.6 40.8L46.4 58.4L51.2 57.6" fill="none" stroke="#171714" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M41.6 11.2C23.2 15.2 16.8 33.6 27.2 48.8L45.6 15.2L41.6 11.2Z" fill="#E64BB8" stroke="#171714" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M28.8 25.6C28.8 24.4 31.2 24.4 31.2 26.8C31.2 28 28.8 28 28.8 25.6Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M33.6 24C33.6 22.8 36 22.8 36 25.2C36 26.4 33.6 26.4 33.6 24Z" fill="#171714" stroke="#171714" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M30.4 29.6C32.27 31.2 33.87 30.93 35.2 28.8" fill="none" stroke="#171714" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8.8 61.6L63.2 61.6" fill="none" stroke="#171714" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(276, 8)">
+            <path d="M18.51 26.74L8.23 16.46M53.49 26.74L63.77 16.46" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24.69 7.2L47.31 7.2L58.63 27.77L47.31 47.31L24.69 47.31L13.37 27.77L24.69 7.2Z" fill="#D9F473" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M26.74 23.66C29.14 26.4 31.54 26.4 33.94 23.66M38.06 23.66C40.46 26.4 42.86 26.4 45.26 23.66" fill="none" stroke="#171714" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M32.91 30.86C34.97 32.57 37.03 32.57 39.09 30.86" fill="none" stroke="#171714" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M23.66 47.31C31.89 44.57 40.11 44.57 48.34 47.31" fill="none" stroke="#171714" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <g transform="translate(24, 143)">
+          <text x="0" y="12.5" font-family="DM Sans" font-size="12.5" fill="#5F5E55">Gentle transform-only loops (useReducedMotion safe) — Buddy waves on onboarding, Sleepy breathes on rest cards, Walker struts in Habit Detail, Zen floats in Progress.</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

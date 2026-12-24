@@ -1,0 +1,181 @@
+<svg viewBox="0 0 375 812" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="375" height="812" fill="#FFFCF6"/>
+
+  <!-- Status Bar -->
+  <rect width="375" height="48" fill="#FFFCF6"/>
+  <text x="20" y="32" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">9:41</text>
+  <text x="320" y="32" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">🔋 87%</text>
+
+  <!-- Top Safe Area -->
+  <rect x="0" y="48" width="375" height="44" fill="#FFFCF6"/>
+
+  <!-- Navigation Bar -->
+  <g transform="translate(0, 92)">
+    <rect width="375" height="56" fill="#FFFCF6" stroke="#E0DBD1" stroke-width="0.5"/>
+    <text x="24" y="36" font-family="DM Sans" font-size="28" font-weight="700" fill="#252525" letter-spacing="-0.5px">Planner</text>
+    <g transform="translate(280, 16)">
+      <rect width="72" height="36" rx="12" fill="#B8D1B0"/>
+      <text x="36" y="25" font-family="DM Sans" font-size="13" font-weight="600" fill="#252525" text-anchor="middle">+ Task</text>
+    </g>
+  </g>
+
+  <!-- Date Header -->
+  <g transform="translate(24, 160)">
+    <text x="0" y="28" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E">Wednesday</text>
+    <text x="0" y="56" font-family="DM Sans" font-size="36" font-weight="700" fill="#252525" letter-spacing="-1px">December 23</text>
+    <g transform="translate(200, 0)">
+      <rect width="130" height="40" rx="12" fill="#F5F0E6"/>
+      <text x="65" y="28" font-family="DM Sans" font-size="14" font-weight="500" fill="#252525" text-anchor="middle">📅 Week View</text>
+    </g>
+  </g>
+
+  <!-- Time Grid Header -->
+  <g transform="translate(24, 230)">
+    <rect width="327" height="40" rx="12" fill="#F5F0E6"/>
+    <text x="40" y="28" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" text-anchor="middle">TIME</text>
+    <text x="140" y="28" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" text-anchor="middle">TASKS & HABITS</text>
+    <text x="280" y="28" font-family="DM Sans" font-size="13" font-weight="600" fill="#89857E" text-anchor="middle">DURATION</text>
+  </g>
+
+  <!-- Time Slots -->
+  <g transform="translate(24, 280)">
+    <!-- 6:00 AM -->
+    <g>
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">6:00</text>
+      <rect x="80" y="0" width="227" height="56" rx="10" fill="#EBF4E8" stroke="#B8D1B0" stroke-width="1.5"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">🧘 Meditate</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#6B9E5E">Habit • 10 min</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#4A7C3D" text-anchor="end">10m</text>
+      <circle cx="310" cy="16" r="8" fill="#B8D1B0"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle">✓</text>
+    </g>
+
+    <!-- 7:00 AM -->
+    <g transform="translate(0, 66)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">7:00</text>
+      <rect x="80" y="0" width="227" height="56" rx="10" fill="#EBF4E8" stroke="#B8D1B0" stroke-width="1.5"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">💧 Drink Water</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#6B9E5E">Habit • 1 glass</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#4A7C3D" text-anchor="end">5m</text>
+      <circle cx="310" cy="16" r="8" fill="#B8D1B0"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle">✓</text>
+    </g>
+
+    <!-- 8:00 AM -->
+    <g transform="translate(0, 132)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">8:00</text>
+      <rect x="80" y="0" width="227" height="72" rx="10" fill="#FDF6E3" stroke="#F2D58A" stroke-width="1.5"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">🏃 Morning Exercise</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#8B7D4A">Habit • 30 min</text>
+      <text x="96" y="58" font-family="DM Sans" font-size="11" font-weight="400" fill="#89857E">In progress: 10/30 min</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#8B7D4A" text-anchor="end">30m</text>
+      <circle cx="310" cy="16" r="8" fill="#F2D58A"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="600" fill="#252525" text-anchor="middle">⏳</text>
+    </g>
+
+    <!-- 9:00 AM - Current Time Indicator -->
+    <g transform="translate(0, 214)">
+      <line x1="0" y1="0" x2="327" y2="0" stroke="#252525" stroke-width="2" stroke-dasharray="4 4"/>
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="700" fill="#252525" text-anchor="middle">9:00</text>
+      <circle cx="40" cy="10" r="6" fill="#252525"/>
+      <line x1="40" y1="16" x2="40" y2="812" stroke="#252525" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- 9:30 AM - Current Task Block (Large) -->
+    <g transform="translate(0, 224)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">9:30</text>
+      <rect x="80" y="0" width="227" height="120" rx="10" fill="#E8F4FD" stroke="#89B8E8" stroke-width="2" filter="drop-shadow(0 2px 8px rgba(137,184,232,0.2))"/>
+      <text x="96" y="24" font-family="DM Sans" font-size="16" font-weight="700" fill="#252525">🎯 Deep Work: Project Alpha</text>
+      <text x="96" y="46" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Task • High Priority</text>
+      <text x="96" y="66" font-family="DM Sans" font-size="12" font-weight="400" fill="#5A9BD8">#work #focus #deadline</text>
+      <rect x="96" y="80" width="120" height="24" rx="6" fill="#89B8E8" opacity="0.2"/>
+      <text x="156" y="96" font-family="DM Sans" font-size="10" font-weight="600" fill="#5A9BD8" text-anchor="middle">90 min focus</text>
+      <text x="290" y="24" font-family="DM Sans" font-size="13" font-weight="500" fill="#5A9BD8" text-anchor="end">90m</text>
+      <circle cx="310" cy="20" r="10" fill="#89B8E8"/>
+      <text x="310" y="25" font-family="DM Sans" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">▶</text>
+    </g>
+
+    <!-- 11:00 AM -->
+    <g transform="translate(0, 354)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">11:00</text>
+      <rect x="80" y="0" width="227" height="56" rx="10" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="1"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">☕ Coffee Break</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Personal • 15 min</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#89857E" text-anchor="end">15m</text>
+      <circle cx="310" cy="16" r="8" fill="#E0DBD1"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+    </g>
+
+    <!-- 11:30 AM -->
+    <g transform="translate(0, 420)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">11:30</text>
+      <rect x="80" y="0" width="227" height="56" rx="10" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="1"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">📧 Check Emails</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Task • Medium Priority</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#89857E" text-anchor="end">30m</text>
+      <circle cx="310" cy="16" r="8" fill="#E0DBD1"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+    </g>
+
+    <!-- 12:00 PM -->
+    <g transform="translate(0, 486)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">12:00</text>
+      <rect x="80" y="0" width="227" height="56" rx="10" fill="#EBF4E8" stroke="#B8D1B0" stroke-width="1.5"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">💧 Drink Water</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#6B9E5E">Habit • 2 glasses</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#4A7C3D" text-anchor="end">5m</text>
+      <circle cx="310" cy="16" r="8" fill="#E0DBD1"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+    </g>
+
+    <!-- 12:30 PM - Lunch -->
+    <g transform="translate(0, 552)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">12:30</text>
+      <rect x="80" y="0" width="227" height="72" rx="10" fill="#FDF6E3" stroke="#F2D58A" stroke-width="1.5"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">🍽️ Lunch Break</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#8B7D4A">Personal • 60 min</text>
+      <text x="96" y="58" font-family="DM Sans" font-size="11" font-weight="400" fill="#89857E">Walk + meal</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#8B7D4A" text-anchor="end">60m</text>
+      <circle cx="310" cy="16" r="8" fill="#E0DBD1"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+    </g>
+
+    <!-- 1:30 PM -->
+    <g transform="translate(0, 634)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">13:30</text>
+      <rect x="80" y="0" width="227" height="96" rx="10" fill="#FFF0F0" stroke="#E8C3C3" stroke-width="1.5"/>
+      <text x="96" y="24" font-family="DM Sans" font-size="16" font-weight="700" fill="#252525">📊 Team Sync Meeting</text>
+      <text x="96" y="46" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E">Task • High Priority</text>
+      <text x="96" y="66" font-family="DM Sans" font-size="12" font-weight="400" fill="#C48A8A">#meeting #team #sync</text>
+      <rect x="96" y="80" width="100" height="24" rx="6" fill="#E8C3C3" opacity="0.2"/>
+      <text x="146" y="96" font-family="DM Sans" font-size="10" font-weight="600" fill="#C48A8A" text-anchor="middle">30 min</text>
+      <text x="290" y="24" font-family="DM Sans" font-size="13" font-weight="500" fill="#C48A8A" text-anchor="end">30m</text>
+      <circle cx="310" cy="20" r="8" fill="#E0DBD1"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+    </g>
+
+    <!-- 2:00 PM -->
+    <g transform="translate(0, 740)">
+      <text x="40" y="20" font-family="DM Sans" font-size="14" font-weight="500" fill="#89857E" text-anchor="middle">14:00</text>
+      <rect x="80" y="0" width="227" height="56" rx="10" fill="#F5F0E6" stroke="#E0DBD1" stroke-width="1"/>
+      <text x="96" y="20" font-family="DM Sans" font-size="15" font-weight="600" fill="#252525">📖 Read Books</text>
+      <text x="96" y="40" font-family="DM Sans" font-size="12" font-weight="400" fill="#89857E">Habit • 20 min</text>
+      <text x="290" y="20" font-family="DM Sans" font-size="13" font-weight="500" fill="#89857E" text-anchor="end">20m</text>
+      <circle cx="310" cy="16" r="8" fill="#E0DBD1"/>
+      <text x="310" y="21" font-family="DM Sans" font-size="10" font-weight="400" fill="#A8A59D" text-anchor="middle">○</text>
+    </g>
+  </g>
+
+  <!-- Bottom Navigation -->
+  <g transform="translate(0, 770)">
+    <rect width="375" height="42" fill="#FFFCF6" stroke="#E0DBD1" stroke-width="0.5"/>
+    <text x="61.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Home</text>
+    <text x="131.5" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Tasks</text>
+    <text x="187.5" y="28" font-family="DM Sans" font-size="13" font-weight="600" fill="#252525" text-anchor="middle">Planner</text>
+    <text x="300" y="28" font-family="DM Sans" font-size="13" font-weight="400" fill="#89857E" text-anchor="middle">Insights</text>
+  </g>
+
+  <!-- Home Indicator -->
+  <rect x="157.5" y="800" width="60" height="5" rx="2.5" fill="#D0CBC1"/>
+</svg>

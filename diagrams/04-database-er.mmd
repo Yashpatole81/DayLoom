@@ -1,0 +1,302 @@
+erDiagram
+    USERS ||--o{ SESSIONS : "has"
+    USERS ||--o{ TASKS : "owns"
+    USERS ||--o{ HABITS : "owns"
+    USERS ||--o{ HABIT_COMPLETIONS : "records"
+    USERS ||--o{ TIME_BLOCKS : "plans"
+    USERS ||--o{ FOCUS_SESSIONS : "tracks"
+    USERS ||--o{ TAGS : "creates"
+    USERS ||--o{ CONTEXTS : "creates"
+    USERS ||--o{ PLANNER_SETTINGS : "configures"
+    USERS ||--o{ SUBSCRIPTIONS : "has"
+    USERS ||--o{ DEVICES : "registers"
+    USERS ||--o{ VERIFICATION_TOKENS : "uses"
+    USERS ||--o{ PASSWORD_RESET_TOKENS : "uses"
+
+    TASKS }|--o{ SUBTASKS : "contains"
+    TASKS }o--o{ TAGS : "tagged_with"
+    TASKS }o--o{ CONTEXTS : "has_context"
+    TASKS ||--o{ TIME_BLOCKS : "scheduled_in"
+    TASKS ||--o{ TASK_DEPENDENCIES : "depends_on"
+    TASKS ||--o{ TASK_HISTORY : "has_history"
+
+    HABITS ||--o{ HABIT_COMPLETIONS : "has_completions"
+    HABITS ||--o{ HABIT_LOGS : "has_logs"
+    HABITS }o--o{ TAGS : "tagged_with"
+    HABITS ||--o{ HABIT_TEMPLATES : "from_template"
+
+    TIME_BLOCKS }o--o{ TASKS : "contains_task"
+    TIME_BLOCKS }o--o{ HABITS : "contains_habit"
+
+    TAGS ||--o{ TASK_TAGS : ""
+    TAGS ||--o{ HABIT_TAGS : ""
+    CONTEXTS ||--o{ TASK_CONTEXTS : ""
+    CONTEXTS ||--o{ HABIT_CONTEXTS : ""
+
+    USERS {
+        uuid id PK
+        string email UK
+        string password_hash
+        string name
+        string avatar_url
+        boolean email_verified
+        boolean is_premium
+        jsonb preferences
+        timestamp created_at
+        timestamp updated_at
+        timestamp last_login_at
+        string timezone
+        string locale
+    }
+
+    SESSIONS {
+        uuid id PK
+        uuid user_id FK
+        string refresh_token_hash UK
+        string device_id
+        string device_name
+        string platform
+        string app_version
+        timestamp expires_at
+        timestamp created_at
+        timestamp last_used_at
+        boolean revoked
+    }
+
+    TASKS {
+        uuid id PK
+        uuid user_id FK
+        string title
+        string notes
+        enum status "pending,in_progress,completed,cancelled"
+        enum priority "none,low,medium,high,urgent"
+        timestamp due_date
+        timestamp start_date
+        timestamp completed_at
+        uuid parent_task_id FK "self-ref"
+        boolean is_recurring
+        string rrule
+        uuid recurring_template_id FK
+        int sort_order
+        timestamp created_at
+        timestamp updated_at
+        int version "optimistic locking"
+        enum sync_status "synced,dirty,conflict"
+    }
+
+    SUBTASKS {
+        uuid id PK
+        uuid task_id FK
+        string title
+        boolean completed
+        int sort_order
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    TAGS {
+        uuid id PK
+        uuid user_id FK
+        string name
+        string color "hex"
+        string icon "emoji/lucide"
+        int usage_count
+        timestamp created_at
+    }
+
+    CONTEXTS {
+        uuid id PK
+        uuid user_id FK
+        string name
+        string color "hex"
+        string icon
+        int sort_order
+        timestamp created_at
+    }
+
+    HABITS {
+        uuid id PK
+        uuid user_id FK
+        string title
+        string notes
+        enum frequency_type "daily,weekly,monthly,custom,interval"
+        jsonb frequency_config "daysOfWeek, interval, dayOfMonth"
+        timestamp start_date
+        timestamp end_date
+        enum reminder_time "none,at_time,smart"
+        timestamp reminder_at
+        int target_count "per period"
+        string color "hex"
+        string icon
+        boolean is_archived
+        uuid template_id FK
+        timestamp created_at
+        timestamp updated_at
+        int version
+        enum sync_status
+    }
+
+    HABIT_COMPLETIONS {
+        uuid id PK
+        uuid habit_id FK
+        uuid user_id FK
+        date completion_date
+        int count "for target_count > 1"
+        string notes
+        timestamp created_at
+        timestamp synced_at
+    }
+
+    HABIT_LOGS {
+        uuid id PK
+        uuid habit_id FK
+        enum action "created,updated,completed,skipped,archived"
+        jsonb metadata
+        timestamp created_at
+    }
+
+    TIME_BLOCKS {
+        uuid id PK
+        uuid user_id FK
+        date planner_date
+        time start_time
+        time end_time
+        uuid task_id FK
+        uuid habit_id FK
+        enum block_type "task,habit,focus,break,buffer,personal"
+        string title "override title"
+        string color "override color"
+        boolean is_flexible
+        int sort_order
+        timestamp created_at
+        timestamp updated_at
+        int version
+        enum sync_status
+    }
+
+    FOCUS_SESSIONS {
+        uuid id PK
+        uuid user_id FK
+        uuid task_id FK
+        uuid time_block_id FK
+        enum session_type "pomodoro,deep_work,custom"
+        int planned_duration_min
+        int actual_duration_min
+        int completed_pomodoros
+        timestamp started_at
+        timestamp ended_at
+        boolean was_interrupted
+        string interruption_reason
+        timestamp created_at
+    }
+
+    PLANNER_SETTINGS {
+        uuid id PK
+        uuid user_id FK UK
+        time work_day_start
+        time work_day_end
+        int default_block_duration_min
+        int snap_grid_min
+        boolean auto_schedule_habits
+        boolean show_completed_in_planner
+        jsonb focus_defaults "pomodoros, break durations"
+        timestamp updated_at
+    }
+
+    SUBSCRIPTIONS {
+        uuid id PK
+        uuid user_id FK
+        string provider "revenuecat,stripe,apple,google"
+        string provider_subscription_id UK
+        string product_id
+        enum status "active,trial,past_due,canceled,expired"
+        timestamp current_period_start
+        timestamp current_period_end
+        boolean cancel_at_period_end
+        timestamp created_at
+        timestamp updated_at
+    }
+
+    DEVICES {
+        uuid id PK
+        uuid user_id FK
+        string device_token "push token"
+        string platform "ios,android,web"
+        string app_version
+        timestamp last_sync_at
+        timestamp registered_at
+        boolean active
+    }
+
+    VERIFICATION_TOKENS {
+        uuid id PK
+        uuid user_id FK
+        string token_hash UK
+        enum type "email_verify,phone_verify"
+        timestamp expires_at
+        timestamp created_at
+        boolean used
+    }
+
+    PASSWORD_RESET_TOKENS {
+        uuid id PK
+        uuid user_id FK
+        string token_hash UK
+        timestamp expires_at
+        timestamp created_at
+        boolean used
+    }
+
+    TASK_TAGS {
+        uuid task_id FK
+        uuid tag_id FK
+        PK(task_id, tag_id)
+    }
+
+    TASK_CONTEXTS {
+        uuid task_id FK
+        uuid context_id FK
+        PK(task_id, context_id)
+    }
+
+    HABIT_TAGS {
+        uuid habit_id FK
+        uuid tag_id FK
+        PK(habit_id, tag_id)
+    }
+
+    HABIT_CONTEXTS {
+        uuid habit_id FK
+        uuid context_id FK
+        PK(habit_id, context_id)
+    }
+
+    TASK_DEPENDENCIES {
+        uuid task_id FK
+        uuid depends_on_task_id FK
+        enum dependency_type "blocks,relates_to"
+        PK(task_id, depends_on_task_id)
+    }
+
+    TASK_HISTORY {
+        uuid id PK
+        uuid task_id FK
+        enum field_changed "status,priority,due_date,tags,etc"
+        string old_value
+        string new_value
+        timestamp changed_at
+    }
+
+    HABIT_TEMPLATES {
+        uuid id PK
+        string name
+        string description
+        jsonb frequency_config
+        string suggested_color
+        string suggested_icon
+        boolean is_system
+        timestamp created_at
+    }
+
+    %% Indexes as notes
+    note "Indexes:\n- tasks: user_id + due_date + status\n- habit_completions: PARTITION BY RANGE (completion_date) monthly\n- habit_completions: habit_id + completion_date UK\n- time_blocks: user_id + planner_date\n- sessions: user_id + revoked + expires_at\n- subscriptions: user_id + status" as indexes
