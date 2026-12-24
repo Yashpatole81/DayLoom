@@ -30,7 +30,7 @@ const RATE_LIMIT_WINDOW_MS = 60_000;
 const RATE_LIMIT_MAX_REQUESTS = 120;
 
 function getAllowedOrigins(): string[] {
-  const configured = process.env.ALLOWED_ORIGINS?.split(',').map((s) => s.trim()).filter(Boolean);
+  const configured = process.env.ALLOWED_ORIGINS?.split(',').map((s: string) => s.trim()).filter(Boolean);
   return configured && configured.length > 0 ? configured : DEFAULT_ALLOWED_ORIGINS;
 }
 

@@ -24,20 +24,12 @@ function formatHour(hour: number): string {
   return mins === 0 ? `${h12} ${suffix}` : `${h12}:${String(mins).padStart(2, '0')} ${suffix}`;
 }
 
-export type AvatarBuddy = 'loomi' | 'pip' | 'nori' | 'mochi';
+import { localPersistence } from '@/db/local-persistence';
+import type { PersistedAvatarBuddy, PersistedFocusMode, PersistedUserProfile } from '@/db/local-persistence.types';
 
-export interface UserProfile {
-  readonly displayName: string;
-  readonly bio: string;
-  readonly age: number | null;
-  readonly goals: readonly string[];
-  readonly hasOnboarded: boolean;
-  readonly avatarBuddy: AvatarBuddy;
-  readonly weekStartsOn: 'mon' | 'sun';
-  readonly workStartHour: number;
-  readonly workEndHour: number;
-  readonly remindersEnabled: boolean;
-}
+export type AvatarBuddy = PersistedAvatarBuddy;
+export type UserProfile = PersistedUserProfile;
+export type FocusModeState = PersistedFocusMode;
 
 const DEFAULT_PROFILE: UserProfile = {
   displayName: '',
@@ -52,79 +44,6 @@ const DEFAULT_PROFILE: UserProfile = {
   remindersEnabled: true,
 };
 
-const PROFILE_STORAGE_KEY = 'dayloom_profile_v2';
-const WORKSPACE_STORAGE_KEY = 'dayloom_workspace_v2';
-
-interface StoredWorkspace {
-  readonly tasks: readonly Task[];
-  readonly habits: readonly Habit[];
-  readonly blocks: readonly ScheduleBlock[];
-  readonly reflection: string;
-}
-
-function loadStoredWorkspace(): StoredWorkspace {
-  try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      const raw = window.localStorage.getItem(WORKSPACE_STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as Partial<StoredWorkspace>;
-        return {
-          tasks: Array.isArray(parsed.tasks) ? parsed.tasks : [],
-          habits: Array.isArray(parsed.habits) ? parsed.habits : [],
-          blocks: Array.isArray(parsed.blocks) ? parsed.blocks : [],
-          reflection: typeof parsed.reflection === 'string' ? parsed.reflection : '',
-        };
-      }
-    }
-  } catch {
-    // Ignore storage read errors in restricted environments
-  }
-  return { tasks: [], habits: [], blocks: [], reflection: '' };
-}
-
-function persistWorkspace(data: StoredWorkspace): void {
-  try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem(WORKSPACE_STORAGE_KEY, JSON.stringify(data));
-    }
-  } catch {
-    // Ignore storage write errors
-  }
-}
-
-function loadStoredProfile(): UserProfile {
-  try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      const raw = window.localStorage.getItem(PROFILE_STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as Partial<UserProfile>;
-        return { ...DEFAULT_PROFILE, ...parsed };
-      }
-    }
-  } catch {
-    // Ignore storage read errors in restricted environments
-  }
-  return DEFAULT_PROFILE;
-}
-
-function persistProfile(profile: UserProfile): void {
-  try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(profile));
-    }
-  } catch {
-    // Ignore storage write errors
-  }
-}
-
-export interface FocusModeState {
-  readonly active: boolean;
-  readonly taskLabel: string;
-  readonly durationMinutes: number;
-  readonly startedAt: number | null;
-  readonly notificationsMuted: boolean; // DND-style pause for DayLoom reminders while Focus Mode is ON
-}
-
 const DEFAULT_FOCUS_MODE: FocusModeState = {
   active: false,
   taskLabel: '',
@@ -132,6 +51,23 @@ const DEFAULT_FOCUS_MODE: FocusModeState = {
   startedAt: null,
   notificationsMuted: false,
 };
+
+function reconcileFocusMode(raw: Partial<FocusModeState> | null): FocusModeState {
+  if (!raw) return DEFAULT_FOCUS_MODE;
+  const durationMinutes =
+    typeof raw.durationMinutes === 'number'
+      ? Math.max(5, Math.min(180, Math.round(raw.durationMinutes)))
+      : DEFAULT_FOCUS_MODE.durationMinutes;
+  const startedAt = typeof raw.startedAt === 'number' ? raw.startedAt : null;
+  const stillRunning = Boolean(raw.active && startedAt && startedAt + durationMinutes * 60_000 > Date.now());
+  return {
+    active: stillRunning,
+    taskLabel: typeof raw.taskLabel === 'string' ? raw.taskLabel : '',
+    durationMinutes,
+    startedAt: stillRunning ? startedAt : null,
+    notificationsMuted: stillRunning,
+  };
+}
 
 interface DayloomState {
   readonly profile: UserProfile;
@@ -168,17 +104,17 @@ export function getInitials(name: string): string {
   return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
 }
 
-const initialWorkspace = loadStoredWorkspace();
+const hydrated = localPersistence.hydrate();
 
 export const useDayloomStore = create<DayloomState>((set) => ({
-  profile: loadStoredProfile(),
-  focusMode: DEFAULT_FOCUS_MODE,
-  tasks: initialWorkspace.tasks,
-  habits: initialWorkspace.habits,
-  blocks: initialWorkspace.blocks,
-  selectedTaskId: initialWorkspace.tasks[0]?.id ?? '',
-  selectedHabitId: initialWorkspace.habits[0]?.id ?? '',
-  reflection: initialWorkspace.reflection,
+  profile: hydrated.profile ? { ...DEFAULT_PROFILE, ...hydrated.profile } : DEFAULT_PROFILE,
+  focusMode: reconcileFocusMode(hydrated.focusMode),
+  tasks: hydrated.tasks,
+  habits: hydrated.habits,
+  blocks: hydrated.blocks,
+  selectedTaskId: hydrated.tasks[0]?.id ?? '',
+  selectedHabitId: hydrated.habits[0]?.id ?? '',
+  reflection: hydrated.reflection,
 
   toggleFocusMode: (taskLabel) =>
     set((state) => {
@@ -210,27 +146,22 @@ export const useDayloomStore = create<DayloomState>((set) => ({
     })),
 
   updateProfile: (patch) =>
-    set((state) => {
-      const next = { ...state.profile, ...patch };
-      persistProfile(next);
-      return { profile: next };
-    }),
+    set((state) => ({ profile: { ...state.profile, ...patch } })),
 
   completeOnboarding: (input) =>
-    set((state) => {
-      const next: UserProfile = {
+    set((state) => ({
+      profile: {
         ...state.profile,
         displayName: input.displayName.trim(),
         age: input.age,
         goals: [...input.goals],
         avatarBuddy: input.avatarBuddy,
         hasOnboarded: true,
-      };
-      persistProfile(next);
-      return { profile: next };
-    }),
+      },
+    })),
 
-  resetAllData: () =>
+  resetAllData: () => {
+    localPersistence.clearWorkspace();
     set({
       focusMode: DEFAULT_FOCUS_MODE,
       tasks: [],
@@ -239,7 +170,8 @@ export const useDayloomStore = create<DayloomState>((set) => ({
       selectedTaskId: '',
       selectedHabitId: '',
       reflection: '',
-    }),
+    });
+  },
 
   toggleTask: (id) =>
     set((state) => ({
@@ -365,19 +297,12 @@ export const useDayloomStore = create<DayloomState>((set) => ({
   setReflection: (text) => set({ reflection: text }),
 }));
 
-// Auto-persist workspace snapshot (tasks, habits, blocks, reflection) safely on web reloads
+// Synchronous durable persistence on every state slice change (SQLite WAL on Android/iOS, localStorage on Web)
 useDayloomStore.subscribe((state, prev) => {
-  if (
-    state.tasks !== prev.tasks ||
-    state.habits !== prev.habits ||
-    state.blocks !== prev.blocks ||
-    state.reflection !== prev.reflection
-  ) {
-    persistWorkspace({
-      tasks: state.tasks,
-      habits: state.habits,
-      blocks: state.blocks,
-      reflection: state.reflection,
-    });
-  }
+  if (state.profile !== prev.profile) localPersistence.saveProfile(state.profile);
+  if (state.focusMode !== prev.focusMode) localPersistence.saveFocusMode(state.focusMode);
+  if (state.tasks !== prev.tasks) localPersistence.saveTasks(state.tasks);
+  if (state.habits !== prev.habits) localPersistence.saveHabits(state.habits);
+  if (state.blocks !== prev.blocks) localPersistence.saveBlocks(state.blocks);
+  if (state.reflection !== prev.reflection) localPersistence.saveReflection(state.reflection);
 });
