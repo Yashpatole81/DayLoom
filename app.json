@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Day Loom",
-    "slug": "dayloom",
+    "slug": "day-loom",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "dayloom",
@@ -36,6 +36,15 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "5e00c440-4ade-4815-9303-6c3f7da065ec"
+      }
+    },
+    "owner": "yashpatole"
   }
 }
