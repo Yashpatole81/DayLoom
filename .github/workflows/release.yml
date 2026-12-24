@@ -1,0 +1,85 @@
+name: Release Android APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: 'EAS build profile'
+        required: false
+        default: 'preview'
+        type: choice
+        options:
+          - preview
+          - development
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Setup Expo & EAS CLI
+        uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Run TypeScript check
+        run: npm run typecheck
+
+      - name: Build Android APK via EAS
+        id: eas_build
+        env:
+          BUILD_PROFILE: ${{ github.event.inputs.profile || 'preview' }}
+        run: |
+          eas build --platform android --profile "$BUILD_PROFILE" --non-interactive --wait --json > build-result.json
+          APK_URL=$(jq -r '.[0].artifacts.buildUrl // .artifacts.buildUrl // empty' build-result.json)
+          if [ -z "$APK_URL" ]; then
+            echo "ERROR: Could not find APK buildUrl in EAS output:"
+            cat build-result.json
+            exit 1
+          fi
+          echo "apk_url=$APK_URL" >> "$GITHUB_OUTPUT"
+
+      - name: Download APK artifact
+        env:
+          APK_URL: ${{ steps.eas_build.outputs.apk_url }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          FILE_NAME="day-loom-${TAG_NAME}.apk"
+          curl -fSL "$APK_URL" -o "$FILE_NAME"
+          ls -lh "$FILE_NAME"
+          echo "apk_file=$FILE_NAME" >> "$GITHUB_ENV"
+
+      - name: Create GitHub Release with APK
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.apk_file }}
+          generate_release_notes: true
+          name: Day Loom ${{ github.ref_name }}
+
+      - name: Upload APK as workflow artifact (manual runs)
+        if: "!startsWith(github.ref, 'refs/tags/v')"
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.apk_file }}
+          path: ${{ env.apk_file }}

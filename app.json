@@ -45,6 +45,12 @@
         "projectId": "5e00c440-4ade-4815-9303-6c3f7da065ec"
       }
     },
-    "owner": "yashpatole"
+    "owner": "yashpatole",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/5e00c440-4ade-4815-9303-6c3f7da065ec"
+    }
   }
 }
