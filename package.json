@@ -32,6 +32,7 @@
     "expo-router": "~4.0.16",
     "expo-sqlite": "~15.1.4",
     "expo-status-bar": "~2.0.1",
+    "expo-updates": "~0.27.5",
     "hono": "^4.6.15",
     "nativewind": "^4.1.23",
     "query-string": "^7.1.3",
