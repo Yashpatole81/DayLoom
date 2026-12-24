@@ -1,14 +1,16 @@
 {
   "expo": {
-    "name": "Dayloom",
+    "name": "dayLoom",
     "slug": "dayloom",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "dayloom",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "backgroundColor": "#F7F3EA",
+      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#9DB1FA",
       "resizeMode": "contain"
     },
     "ios": {
@@ -18,12 +20,14 @@
     "android": {
       "package": "com.dayloom.app",
       "adaptiveIcon": {
-        "backgroundColor": "#F7F3EA"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#9DB1FA"
       }
     },
     "web": {
       "bundler": "metro",
-      "output": "single"
+      "output": "single",
+      "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-router",
