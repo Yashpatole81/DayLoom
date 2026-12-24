@@ -12,6 +12,7 @@ import {
 } from '@/lib/validation';
 import { BadRequestError } from '@/lib/errors';
 import { DEFAULT_USER_ID } from '@/db/seed';
+import { recordSyncMeta } from '@/db/sync-meta';
 
 interface ResolvedTimes {
   startTime: string;
@@ -110,6 +111,7 @@ export class PlannerRepository {
       createdAt: now,
       updatedAt: now,
     });
+    await recordSyncMeta(this.db, 'schedule_block', id, 'create', 1);
     return (await this.findById(id))!;
   }
 
@@ -135,6 +137,7 @@ export class PlannerRepository {
         updatedAt: Date.now(),
       })
       .where(eq(scheduleBlocksTable.id, id));
+    await recordSyncMeta(this.db, 'schedule_block', id, 'update', current.version + 1);
     return this.findById(id);
   }
 
@@ -145,6 +148,7 @@ export class PlannerRepository {
       .update(scheduleBlocksTable)
       .set({ isDeleted: true, version: current.version + 1, updatedAt: Date.now() })
       .where(eq(scheduleBlocksTable.id, id));
+    await recordSyncMeta(this.db, 'schedule_block', id, 'delete', current.version + 1);
     return true;
   }
 }

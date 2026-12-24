@@ -4,6 +4,7 @@ import type { DayloomDB } from '@/db/client';
 import { dailyNotesTable, type DailyNoteRow } from '@/db/schema';
 import type { UpsertDailyNoteInput } from '@/lib/validation';
 import { DEFAULT_USER_ID } from '@/db/seed';
+import { recordSyncMeta } from '@/db/sync-meta';
 
 export class NoteRepository {
   constructor(private readonly db: DayloomDB) {}
@@ -29,6 +30,7 @@ export class NoteRepository {
           updatedAt: now,
         })
         .where(eq(dailyNotesTable.id, existing.id));
+      await recordSyncMeta(this.db, 'daily_note', existing.id, 'update', 1);
       return (await this.findByDate(date))!;
     }
     const id = `dn-${randomUUID().slice(0, 8)}`;
@@ -41,6 +43,7 @@ export class NoteRepository {
       createdAt: now,
       updatedAt: now,
     });
+    await recordSyncMeta(this.db, 'daily_note', id, 'create', 1);
     return (await this.findByDate(date))!;
   }
 }

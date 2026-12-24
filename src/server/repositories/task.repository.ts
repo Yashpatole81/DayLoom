@@ -1,37 +1,13 @@
 import { and, asc, eq, gte, inArray, like, or, sql } from 'drizzle-orm';
 import { randomUUID } from 'node:crypto';
 import type { DayloomDB } from '@/db/client';
-import { subtasksTable, syncMetadataTable, tasksTable, type SubtaskRow, type TaskRow } from '@/db/schema';
+import { subtasksTable, tasksTable, type SubtaskRow, type TaskRow } from '@/db/schema';
+import { recordSyncMeta } from '@/db/sync-meta';
 import type { CreateTaskInput, TaskQuery, UpdateTaskInput } from '@/lib/validation';
 import { DEFAULT_USER_ID, getTodayISO } from '@/db/seed';
 
 export interface TaskWithSubtasks extends TaskRow {
   readonly subtasks: readonly SubtaskRow[];
-}
-
-async function recordSyncMeta(db: DayloomDB, entityType: string, entityId: string, operation: 'create' | 'update' | 'delete', version: number): Promise<void> {
-  const now = Date.now();
-  const existing = await db
-    .select()
-    .from(syncMetadataTable)
-    .where(and(eq(syncMetadataTable.entityType, entityType), eq(syncMetadataTable.entityId, entityId)))
-    .get();
-  if (existing) {
-    await db
-      .update(syncMetadataTable)
-      .set({ operation, version, syncStatus: 'pending', updatedAt: now })
-      .where(eq(syncMetadataTable.id, existing.id));
-  } else {
-    await db.insert(syncMetadataTable).values({
-      id: `sm-${randomUUID()}`,
-      entityType,
-      entityId,
-      operation,
-      version,
-      syncStatus: 'pending',
-      updatedAt: now,
-    });
-  }
 }
 
 export class TaskRepository {

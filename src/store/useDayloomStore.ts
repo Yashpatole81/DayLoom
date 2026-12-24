@@ -53,6 +53,44 @@ const DEFAULT_PROFILE: UserProfile = {
 };
 
 const PROFILE_STORAGE_KEY = 'dayloom_profile_v2';
+const WORKSPACE_STORAGE_KEY = 'dayloom_workspace_v2';
+
+interface StoredWorkspace {
+  readonly tasks: readonly Task[];
+  readonly habits: readonly Habit[];
+  readonly blocks: readonly ScheduleBlock[];
+  readonly reflection: string;
+}
+
+function loadStoredWorkspace(): StoredWorkspace {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      const raw = window.localStorage.getItem(WORKSPACE_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw) as Partial<StoredWorkspace>;
+        return {
+          tasks: Array.isArray(parsed.tasks) ? parsed.tasks : [],
+          habits: Array.isArray(parsed.habits) ? parsed.habits : [],
+          blocks: Array.isArray(parsed.blocks) ? parsed.blocks : [],
+          reflection: typeof parsed.reflection === 'string' ? parsed.reflection : '',
+        };
+      }
+    }
+  } catch {
+    // Ignore storage read errors in restricted environments
+  }
+  return { tasks: [], habits: [], blocks: [], reflection: '' };
+}
+
+function persistWorkspace(data: StoredWorkspace): void {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      window.localStorage.setItem(WORKSPACE_STORAGE_KEY, JSON.stringify(data));
+    }
+  } catch {
+    // Ignore storage write errors
+  }
+}
 
 function loadStoredProfile(): UserProfile {
   try {
@@ -130,15 +168,17 @@ export function getInitials(name: string): string {
   return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
 }
 
+const initialWorkspace = loadStoredWorkspace();
+
 export const useDayloomStore = create<DayloomState>((set) => ({
   profile: loadStoredProfile(),
   focusMode: DEFAULT_FOCUS_MODE,
-  tasks: [],
-  habits: [],
-  blocks: [],
-  selectedTaskId: '',
-  selectedHabitId: '',
-  reflection: '',
+  tasks: initialWorkspace.tasks,
+  habits: initialWorkspace.habits,
+  blocks: initialWorkspace.blocks,
+  selectedTaskId: initialWorkspace.tasks[0]?.id ?? '',
+  selectedHabitId: initialWorkspace.habits[0]?.id ?? '',
+  reflection: initialWorkspace.reflection,
 
   toggleFocusMode: (taskLabel) =>
     set((state) => {
@@ -324,3 +364,20 @@ export const useDayloomStore = create<DayloomState>((set) => ({
 
   setReflection: (text) => set({ reflection: text }),
 }));
+
+// Auto-persist workspace snapshot (tasks, habits, blocks, reflection) safely on web reloads
+useDayloomStore.subscribe((state, prev) => {
+  if (
+    state.tasks !== prev.tasks ||
+    state.habits !== prev.habits ||
+    state.blocks !== prev.blocks ||
+    state.reflection !== prev.reflection
+  ) {
+    persistWorkspace({
+      tasks: state.tasks,
+      habits: state.habits,
+      blocks: state.blocks,
+      reflection: state.reflection,
+    });
+  }
+});

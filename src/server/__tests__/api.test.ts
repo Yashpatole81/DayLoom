@@ -9,7 +9,7 @@ async function setup() {
   const handle = createDatabase(':memory:');
   await seedDatabase(handle.db);
   const app = createApp(handle.db);
-  return { app, close: handle.close };
+  return { app, raw: handle.raw, close: handle.close };
 }
 
 test('GET /api/health returns healthy envelope', async () => {
@@ -272,6 +272,41 @@ test('Security hardening: malformed JSON -> 400, invalid calendar date -> 400, s
       body: hugePayload,
     });
     assert.equal(tooLarge.status, 413);
+  } finally {
+    close();
+  }
+});
+
+test('sync_metadata tracks writes across tasks, habits, planner blocks, and daily notes', async () => {
+  const { app, raw, close } = await setup();
+  try {
+    await app.request('/api/v1/tasks', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: 'Sync Task', dueDate: DEFAULT_SEED_DATE }),
+    });
+    await app.request('/api/v1/habits', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: 'Sync Habit', weekdays: [0, 1, 2, 3, 4, 5, 6] }),
+    });
+    await app.request('/api/v1/planner/blocks', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: 'Sync Event', date: DEFAULT_SEED_DATE, startTime: '09:00', endTime: '10:00' }),
+    });
+    await app.request(`/api/v1/notes/${DEFAULT_SEED_DATE}`, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ content: 'Sync note' }),
+    });
+
+    const rows = raw.prepare('SELECT entity_type FROM sync_metadata').all() as Array<{ entity_type: string }>;
+    const types = new Set(rows.map((r) => r.entity_type));
+    assert.equal(types.has('task'), true);
+    assert.equal(types.has('habit'), true);
+    assert.equal(types.has('schedule_block'), true);
+    assert.equal(types.has('daily_note'), true);
   } finally {
     close();
   }

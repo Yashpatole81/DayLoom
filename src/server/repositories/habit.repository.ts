@@ -4,6 +4,7 @@ import type { DayloomDB } from '@/db/client';
 import { habitCompletionsTable, habitsTable, type HabitCompletionRow, type HabitRow } from '@/db/schema';
 import type { CreateHabitInput, UpdateHabitInput } from '@/lib/validation';
 import { DEFAULT_USER_ID, getTodayISO } from '@/db/seed';
+import { recordSyncMeta } from '@/db/sync-meta';
 
 export interface HabitWithHistory extends HabitRow {
   readonly weekdays: readonly number[];
@@ -122,6 +123,7 @@ export class HabitRepository {
       createdAt: now,
       updatedAt: now,
     });
+    await recordSyncMeta(this.db, 'habit', id, 'create', 1);
     return (await this.findById(id))!;
   }
 
@@ -143,6 +145,7 @@ export class HabitRepository {
         updatedAt: Date.now(),
       })
       .where(eq(habitsTable.id, id));
+    await recordSyncMeta(this.db, 'habit', id, 'update', current.version + 1);
     return this.findById(id);
   }
 
@@ -153,6 +156,7 @@ export class HabitRepository {
       .update(habitsTable)
       .set({ isDeleted: true, version: current.version + 1, updatedAt: Date.now() })
       .where(eq(habitsTable.id, id));
+    await recordSyncMeta(this.db, 'habit', id, 'delete', current.version + 1);
     return true;
   }
 
@@ -196,6 +200,7 @@ export class HabitRepository {
       .update(habitsTable)
       .set({ streakDays: nextStreak, bestStreakDays: best, version: habit.version + 1, updatedAt: Date.now() })
       .where(eq(habitsTable.id, habitId));
+    await recordSyncMeta(this.db, 'habit', habitId, 'update', habit.version + 1);
 
     return this.findById(habitId, date);
   }
